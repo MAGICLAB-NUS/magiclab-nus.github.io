@@ -413,12 +413,28 @@
         <div class="container">
           <div class="bottom-grid">
             <div class="visitor-card bottom-card">
-              <h2>Group Photo</h2>
-              <img
-                class="fixed-photo"
-                src="ca.png"
-                alt="Magical moments"
-              />
+              <h2 id="group-photo-heading">Group Photo</h2>
+              <div class="photo-carousel" role="region" aria-roledescription="carousel" aria-labelledby="group-photo-heading">
+                <div class="photo-track" id="group-photo-track" tabindex="0" aria-label="Group photos. Swipe or use the arrow keys to browse.">
+                  <div class="photo-slide" role="group" aria-roledescription="slide" aria-label="1 of 2: Latest group photo">
+                    <img src="group-photo-2026-11.jpg" alt="MAGIC Lab members gathered around a table for a group dinner" width="4032" height="3024" loading="lazy" />
+                  </div>
+                  <div class="photo-slide" role="group" aria-roledescription="slide" aria-label="2 of 2: Previous group photo">
+                    <img src="ca.png" alt="MAGIC Lab's previous group photo" width="4032" height="3024" loading="lazy" />
+                  </div>
+                </div>
+                <div class="photo-controls" hidden>
+                  <button type="button" class="photo-arrow" data-photo-prev aria-label="Previous group photo" aria-controls="group-photo-track">&#8592;</button>
+                  <div class="photo-pagination">
+                    <div class="photo-dots" role="group" aria-label="Choose a group photo">
+                      <button type="button" class="photo-dot" data-photo-index="0" aria-label="Show latest group photo" aria-pressed="true" aria-controls="group-photo-track"><span></span></button>
+                      <button type="button" class="photo-dot" data-photo-index="1" aria-label="Show previous group photo" aria-pressed="false" aria-controls="group-photo-track"><span></span></button>
+                    </div>
+                    <span class="photo-status" aria-live="polite" aria-atomic="true">1 / 2 · Latest group photo</span>
+                  </div>
+                  <button type="button" class="photo-arrow" data-photo-next aria-label="Next group photo" aria-controls="group-photo-track">&#8594;</button>
+                </div>
+              </div>
             </div>
 
             <div class="visitor-card bottom-card">
