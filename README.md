@@ -1,49 +1,44 @@
-# MAGIC Lab Website for GitHub Pages
+# MAGIC Lab website
 
-This folder contains a static website for `MAGIC Lab` that is ready to host on GitHub Pages without a build step.
+Public website for MAGIC Lab at NUS School of Computing: https://magiclab-nus.github.io/.
 
-## Files
-
-- `index.html`: main page content
-- `styles.css`: layout, colors, typography, and responsive behavior
-- `script.js`: mobile menu toggle and footer year
-
-## Customize
-
-Update the lab content in `index.html`:
-
-- research areas
-- publication entries and links
-- team members
-- news items
-- contact email and address
-
-## Publish on GitHub Pages
-
-### Recommended for this site
-
-1. Create or use the repository named `magic-ailab.github.io`.
-2. Copy the contents of this folder into the repository root.
-3. Push to the `main` branch.
-4. In GitHub, open `Settings > Pages`.
-5. Under `Build and deployment`, set:
-   - `Source`: `Deploy from a branch`
-   - `Branch`: `main` and `/ (root)`
-6. Visit `https://magic-ailab.github.io/`.
+This is a static site. GitHub Pages serves the repository root from `main`; no build system, JavaScript framework, or package installation is required for deployment.
 
 ## Local preview
 
-You can open `index.html` directly in a browser for a quick preview. If you want to use a local server instead:
-
-```bash
+```sh
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000/`.
+Open http://localhost:8000/.
 
-## Good next upgrades
+## Updating content
 
-- add exact Google Scholar, GitHub, and CV links for Jiafei Duan
-- add project thumbnails, demo videos, and publication images
-- split publications, people, and news into separate pages
-- add a `CNAME` file later if you switch to a custom domain
+- `index.html`: research areas, news, people, robots, recruitment, and lab photos.
+- `styles.css`: responsive layout and visual styling.
+- `script.js`: navigation, publication filtering, accessible video controls, and the photo carousel.
+- `data/publications.json`: publication titles, complete author lists, venues, awards, resource links, and featured selections.
+
+After editing publication data, regenerate the publication HTML:
+
+```sh
+python3 scripts/build_publications.py
+```
+
+Commit both the JSON and the generated `index.html`. Publication content is present in the HTML for search engines and readers without JavaScript. Search and year filtering enhance that static list. Set `selected` on an entry to feature it, and optionally provide an `image` path. Set the top-level `updated` field to the verification date; the generator also refreshes the displayed count and month.
+
+## Sources and assets
+
+The December 9, 2026 refresh uses the publication metadata at https://jiafei1224.github.io/#research. Four earlier publications from the existing lab site are retained with arXiv links. Each JSON entry records its source. The IEEE TETCI survey's 2022 date was checked against https://ieeexplore.ieee.org/document/9687596.
+
+Featured publication previews in `assets/publications/` are stills from the research videos on Jiafei Duan's website. `assets/media/force2act-demo.mp4` is a short, silent excerpt of the Force2Act demo from that site. It loads when visible, pauses offscreen, and does not automatically play when reduced motion or data saving is requested. The original robot images and lab photos are retained.
+
+## Before publishing
+
+```sh
+python3 scripts/build_publications.py
+node --check script.js
+git diff --check
+```
+
+Preview desktop and mobile layouts; check publication search, year filters, the mobile navigation, and the photo carousel. Push to `main` to deploy through GitHub Pages.

@@ -1,0 +1,1660 @@
+{
+  "updated": "2026-12-09",
+  "source": "https://jiafei1224.github.io/#research",
+  "publications": [
+    {
+      "title": "OmniAct: One Policy, One Million Embodiments",
+      "authors": [
+        "Xiang Fan*",
+        "Yuheng Wang*",
+        "Jiayuan Yan",
+        "Bohan Fang",
+        "Wisdom Oluchi Ikezogwo",
+        "Ainaz Eftekhar",
+        "Max Argus",
+        "Zhongzheng Ren",
+        "Jiafei Duan",
+        "Ranjay Krishna"
+      ],
+      "year": 2026,
+      "venue": "Preprint",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.33158"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/worldio/omniact"
+        },
+        {
+          "label": "Project",
+          "url": "https://omniact.github.io/"
+        }
+      ],
+      "selected": true,
+      "source": "https://jiafei1224.github.io/#research",
+      "image": "assets/publications/omniact.jpg",
+      "media_source": "https://jiafei1224.github.io/images/publications/20261130_omniact.mp4"
+    },
+    {
+      "title": "PROVE: Predict-to-Specify and Observe-to-Verify for Human-Aligned Evaluation of Mobile Manipulation",
+      "authors": [
+        "Bowen Lyu",
+        "Yunan Liu",
+        "Liaoyuan Fan",
+        "Qinchuan Cheng",
+        "Jiafei Duan",
+        "Cheston Tan",
+        "Shijie Li"
+      ],
+      "year": 2026,
+      "venue": "Preprint",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2611.33733"
+        },
+        {
+          "label": "Project",
+          "url": "https://sj-li.com/projects/prove/"
+        },
+        {
+          "label": "Video",
+          "url": "https://jiafei1224.github.io/images/publications/20261125_prove.mp4"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "Force2Act: A Force-Aware Visuomotor Policy for Generalizable Compliant Robot Manipulation",
+      "authors": [
+        "Keerthi Vasan Murugan",
+        "Fangguo Zhao",
+        "Jiafei Duan"
+      ],
+      "year": 2026,
+      "venue": "Preprint",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.29208"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/MAGICLAB-NUS/Force2Act"
+        },
+        {
+          "label": "Project",
+          "url": "https://magiclab-nus.github.io/Force2Act/"
+        },
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/NUSMAGIC/Force2Act-Sim"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/NUSMAGIC/Force2Act-Bench-Data"
+        },
+        {
+          "label": "Video",
+          "url": "https://jiafei1224.github.io/images/publications/20261122_force2act.mp4"
+        }
+      ],
+      "selected": true,
+      "source": "https://jiafei1224.github.io/#research",
+      "image": "assets/publications/force2act.jpg",
+      "media_source": "https://jiafei1224.github.io/images/publications/20261122_force2act.mp4"
+    },
+    {
+      "title": "BiCAT: Bimanual Coordination Action Tokenization",
+      "authors": [
+        "Xuanwei Liu",
+        "Guipu Cao",
+        "Zhongyi Luo",
+        "Jiafei Duan"
+      ],
+      "year": 2026,
+      "venue": "Preprint",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2611.23499"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/MAGICLAB-NUS/BiCAT"
+        },
+        {
+          "label": "Project",
+          "url": "https://magiclab-nus.github.io/BiCAT/"
+        }
+      ],
+      "selected": true,
+      "source": "https://jiafei1224.github.io/#research",
+      "image": "assets/publications/bicat.jpg",
+      "media_source": "https://jiafei1224.github.io/images/publications/20261118_bicat.mp4"
+    },
+    {
+      "title": "RoboMoCap: A Large-Scale Whole-Body Motion Capture Dataset with Egocentric Vision for Robot Learning",
+      "authors": [
+        "Mayur Deshmukh",
+        "Aaron Tung",
+        "Junyi Li",
+        "Nikash Bhardwaj",
+        "Ademi Adeniji",
+        "Vincent Liu",
+        "Michael Cho",
+        "Jiafei Duan"
+      ],
+      "year": 2026,
+      "venue": "Preprint",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.10994"
+        },
+        {
+          "label": "Project",
+          "url": "https://bitrobot-foundation.github.io/robomocap/"
+        },
+        {
+          "label": "Video",
+          "url": "https://jiafei1224.github.io/images/publications/20261107_robomocap.mp4"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap"
+        }
+      ],
+      "selected": true,
+      "source": "https://jiafei1224.github.io/#research",
+      "image": "assets/publications/robomocap.jpg",
+      "media_source": "https://jiafei1224.github.io/images/publications/20261107_robomocap.mp4"
+    },
+    {
+      "title": "RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild",
+      "authors": [
+        "Tan Sang Nguyen*§",
+        "Yi Ru Wang*§",
+        "Shailesh Shailesh*§",
+        "Gang Yang§",
+        "Jiamo Hu§",
+        "Jianuo Jiang§",
+        "Haoquan Fang§",
+        "Zhongzheng Ren§",
+        "Zhongyi Luo§",
+        "Ian Chong§",
+        "Aaron Tung§",
+        "Santiago Pravisani§",
+        "Minghui Lin",
+        "Yao Mo",
+        "Ishneet Singh",
+        "Benjamin Tee",
+        "Harold Soh",
+        "Siddhartha Srinivasa",
+        "Dieter Fox",
+        "David Hsu",
+        "Haoming Song",
+        "Maxime Ellerbach",
+        "Thomas Wolf",
+        "Pepijn Kooijmans§",
+        "Ruijie He§",
+        "Michael Cho§",
+        "Jiafei Duan§"
+      ],
+      "year": 2026,
+      "venue": "Preprint",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2611.02497"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/RoboColosseum/"
+        },
+        {
+          "label": "Project",
+          "url": "https://robocolosseum.ai/"
+        },
+        {
+          "label": "Models & data",
+          "url": "https://huggingface.co/RoboColosseum"
+        },
+        {
+          "label": "Video",
+          "url": "https://jiafei1224.github.io/images/publications/20261102_robocolosseum.mp4"
+        }
+      ],
+      "selected": true,
+      "source": "https://jiafei1224.github.io/#research",
+      "image": "assets/publications/robocolosseum.jpg",
+      "media_source": "https://jiafei1224.github.io/images/publications/20261102_robocolosseum.mp4"
+    },
+    {
+      "title": "VLALagBench: Understanding When and Why VLA Inference Latency Matters",
+      "authors": [
+        "Qi Wen",
+        "Borui Xu",
+        "Hussein Amro",
+        "Hongshi Tan",
+        "Hanmin Lin",
+        "Chaoyi Ruan",
+        "Shanghao Liu",
+        "Gang Yang",
+        "Yuejiang Liu",
+        "Jiafei Duan",
+        "Bingsheng He",
+        "Jason Clemons",
+        "Christos Kozyrakis",
+        "Wenqi Jiang"
+      ],
+      "year": 2026,
+      "venue": "Preprint",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2611.03103"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "MolmoSpaces-CommonSense: Evaluating Commonsense in Robotic Manipulation Policies",
+      "authors": [
+        "Arjun Guru",
+        "Max Argus",
+        "Jae Sung Park",
+        "Jiafei Duan",
+        "Ali Farhadi",
+        "Ranjay Krishna"
+      ],
+      "year": 2026,
+      "venue": "Preprint",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://github.com/allenai/molmospaces/blob/commonsense-paper/projects/commonsense/molmospaces_commonsense.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/allenai/molmospaces"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "Reflex: Visually Grounded Reactive Humanoid Control",
+      "authors": [
+        "Taoyang Jia*",
+        "Weikai Huang*",
+        "Linxin Song*",
+        "Jared Darlington",
+        "Jieyu Zhao",
+        "Yue Wang",
+        "Jiafei Duan",
+        "Zhongzheng Ren",
+        "Ranjay Krishna"
+      ],
+      "year": 2026,
+      "venue": "Preprint",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://toberj.github.io/reflex/static/paper/reflex.pdf"
+        },
+        {
+          "label": "Project",
+          "url": "https://toberj.github.io/reflex/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "Grounded Action Model: 3D Grounding as a Foundation for Robotics",
+      "authors": [
+        "Gehao Zhang",
+        "Weikai Huang",
+        "Shailesh Shailesh",
+        "Yiyan Peng",
+        "Jiafei Duan†",
+        "Ranjay Krishna†"
+      ],
+      "year": 2026,
+      "venue": "Preprint",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2609.23863"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/GehaoZhang6/Grounded-Action-Model"
+        },
+        {
+          "label": "Project",
+          "url": "https://grounded-action-model.github.io/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models",
+      "authors": [
+        "Jianman Lin*",
+        "Shailesh Shailesh*",
+        "Zhongyi Luo",
+        "Jiafei Duan"
+      ],
+      "year": 2026,
+      "venue": "Preprint",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://magiclab-nus.github.io/LIT/static/paper/LIT.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/MAGICLAB-NUS/LIT"
+        },
+        {
+          "label": "Project",
+          "url": "https://magiclab-nus.github.io/LIT/"
+        }
+      ],
+      "selected": true,
+      "source": "https://jiafei1224.github.io/#research",
+      "image": "assets/publications/lit.jpg",
+      "media_source": "https://jiafei1224.github.io/images/publications/20260912_lit.mp4"
+    },
+    {
+      "title": "MolmoMotion: Forecasting Point Trajectories in 3D with Language Instruction",
+      "authors": [
+        "Jianing Zhang*",
+        "Chenhao Zheng*",
+        "Yajun Yang",
+        "Max Argus",
+        "Rustin Soraki",
+        "Winson Han",
+        "Taira Anderson",
+        "Chun-Liang Li",
+        "Shuo Liu",
+        "Jiafei Duan",
+        "Zhongzheng Ren",
+        "Jieyu Zhang",
+        "Ranjay Krishna"
+      ],
+      "year": 2026,
+      "venue": "NeurIPS",
+      "distinction": "Spotlight",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2606.18558"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/allenai/molmo-motion"
+        },
+        {
+          "label": "Project",
+          "url": "https://molmomotion.github.io/"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/allenai/molmo-motion-1m"
+        },
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/collections/allenai/molmomotion"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models",
+      "authors": [
+        "Zijun Lin",
+        "Jiafei Duan",
+        "Haoquan Fang",
+        "Dieter Fox‡",
+        "Ranjay Krishna‡",
+        "Cheston Tan",
+        "Bihan Wen"
+      ],
+      "year": 2026,
+      "venue": "IROS",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2510.01642"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Jimntu/FailSafe_code"
+        },
+        {
+          "label": "Project",
+          "url": "https://jimntu.github.io/FailSafe/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "WildDet3D: Scaling Promptable 3D Detection in the Wild",
+      "authors": [
+        "Weikai Huang*",
+        "Jieyu Zhang*",
+        "Sijun Li",
+        "Taoyang Jia",
+        "Jiafei Duan",
+        "Yunqian Cheng",
+        "Jaemin Cho",
+        "Matthew Wallingford",
+        "Rustin Soraki",
+        "Chris Dongjoo Kim",
+        "Shuo Liu",
+        "Donovan Clay",
+        "Taira Anderson",
+        "Winson Han",
+        "Ali Farhadi",
+        "Bharath Hariharan",
+        "Zhongzheng Ren‡",
+        "Ranjay Krishna‡"
+      ],
+      "year": 2026,
+      "venue": "Preprint",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://allenai.org/papers/wilddet3d"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/allenai/WildDet3D"
+        },
+        {
+          "label": "Blog",
+          "url": "https://allenai.org/blog/wilddet3d"
+        },
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/spaces/allenai/WildDet3D"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/allenai/WildDet3D-Data"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "MolmoAct2: Action Reasoning Models for Real-World Deployment",
+      "authors": [
+        "Haoquan Fang*",
+        "Jiafei Duan*",
+        "Donovan Clay§",
+        "Sam Wang§",
+        "Shuo Liu§",
+        "Weikai Huang§",
+        "Xiang Fan§",
+        "Wei-Chuan Tsai§",
+        "Shirui Chen§",
+        "Yi Ru Wang§",
+        "Shanli Xing§",
+        "Jaemin Cho",
+        "Jae Sung Park",
+        "Ainaz Eftekhar",
+        "Peter Sushko",
+        "Karen Farley",
+        "Angad Wadhwa",
+        "Cole Harrison",
+        "Winson Han",
+        "Ying-Chun Lee",
+        "Eli VanderBilt",
+        "Rose Hendrix",
+        "Suveen Ellawela",
+        "Lucas Ngoo",
+        "Joyce Chai",
+        "Zhongzheng Ren",
+        "Ali Farhadi",
+        "Dieter Fox",
+        "Ranjay Krishna"
+      ],
+      "year": 2026,
+      "venue": "CoRL",
+      "distinction": "Spotlight",
+      "awards": [
+        "TAG @ CoRL 2026 Best Paper Award"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2605.02881"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/allenai/molmoact2"
+        },
+        {
+          "label": "Blog",
+          "url": "https://allenai.org/blog/molmoact2"
+        }
+      ],
+      "selected": true,
+      "source": "https://jiafei1224.github.io/#research",
+      "image": "assets/publications/molmoact2.jpg",
+      "media_source": "https://jiafei1224.github.io/images/publications/20260505_molmoact2.mp4"
+    },
+    {
+      "title": "MolmoSpaces: A Large-Scale Open Ecosystem for Robot Navigation and Manipulation",
+      "authors": [
+        "Yejin Kim",
+        "Wilbert Pumacay",
+        "Omar Rayyan",
+        "Max Argus",
+        "Winson Han",
+        "Eli VanderBilt",
+        "Jordi Salvador",
+        "Abhay Deshpande",
+        "Rose Hendrix",
+        "Snehal Jauhri",
+        "Shuo Liu",
+        "Nur Muhammad Mahi Shafiullah",
+        "Maya Guru",
+        "Ainaz Eftekhar",
+        "Karen Farley",
+        "Donovan Clay",
+        "Jiafei Duan",
+        "Arjun Guru",
+        "Piper Wolters",
+        "Alvaro Herrasti",
+        "Ying-Chun Lee",
+        "Georgia Chalvatzaki",
+        "Yuchen Cui",
+        "Ali Farhadi",
+        "Dieter Fox",
+        "Ranjay Krishna"
+      ],
+      "year": 2026,
+      "venue": "RSS",
+      "distinction": "Oral",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://allenai.org/papers/molmospaces"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/allenai/molmospaces"
+        },
+        {
+          "label": "Blog",
+          "url": "https://allenai.org/blog/molmospaces"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "MolmoB0T: Large-Scale Simulation Enables Zero-Shot Manipulation",
+      "authors": [
+        "Abhay Deshpande",
+        "Maya Guru",
+        "Rose Hendrix",
+        "Snehal Jauhri",
+        "Ainaz Eftekhar",
+        "Rohun Tripathi",
+        "Max Argus",
+        "Jordi Salvador",
+        "Haoquan Fang",
+        "Matthew Wallingford",
+        "Wilbert Pumacay",
+        "Yejin Kim",
+        "Quinn Pfeifer",
+        "Ying-Chun Lee",
+        "Piper Wolters",
+        "Omar Rayyan",
+        "Mingtong Zhang",
+        "Jiafei Duan",
+        "Karen Farley",
+        "Winson Han",
+        "Eli Vanderbilt",
+        "Dieter Fox",
+        "Ali Farhadi",
+        "Georgia Chalvatzaki",
+        "Dhruv Shah",
+        "Ranjay Krishna"
+      ],
+      "year": 2026,
+      "venue": "CoRL",
+      "distinction": "Oral",
+      "awards": [
+        "ICRA 2026 Beyond Teleoperation Workshop Best Paper Award",
+        "ICRA 2026 VLA Pipeline Workshop Best Paper Award",
+        "ICRA 2026 SDRL Workshop Best Paper Award"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://allenai.org/papers/molmobot"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/allenai/molmospaces"
+        },
+        {
+          "label": "Blog",
+          "url": "https://allenai.org/blog/molmobot-robot-manipulation"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "TOPReward: Token Probabilities as Hidden Zero-Shot Rewards for Robotics",
+      "authors": [
+        "Shirui Chen",
+        "Cole Harrison",
+        "Ying-Chun Lee",
+        "Angela Jin Yang",
+        "Jason Ren",
+        "Lillian J. Ratliff",
+        "Jiafei Duan‡",
+        "Dieter Fox‡",
+        "Ranjay Krishna‡"
+      ],
+      "year": 2026,
+      "venue": "CoRL",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2602.19313"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/TOPReward/TOPReward"
+        },
+        {
+          "label": "Project",
+          "url": "https://topreward.github.io/webpage/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "VLS: Steering Pretrained Robot Policies via Vision-Language Models",
+      "authors": [
+        "Shuo Liu",
+        "Ishneet Sukhvinder Singh",
+        "Yiqing Xu",
+        "Jiafei Duan‡",
+        "Ranjay Krishna‡"
+      ],
+      "year": 2026,
+      "venue": "CoRL",
+      "distinction": "",
+      "awards": [
+        "CVPR 2026 3D-LLM/VLA Workshop Best Paper Runner-Up",
+        "Foundation Models Meet Embodied Agents @ CVPR 2026 Outstanding Paper Award"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2602.03973"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Vision-Language-Steering/code"
+        },
+        {
+          "label": "Project",
+          "url": "https://vision-language-steering.github.io/webpage/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "Recurrent-Depth VLA: Implicit Test-Time Compute Scaling of Vision-Language-Action Models via Latent Iterative Reasoning",
+      "authors": [
+        "Yalcin Tur",
+        "Jalal Naghiyev",
+        "Haoquan Fang",
+        "Wei-Chuan Tsai",
+        "Jiafei Duan‡",
+        "Dieter Fox‡",
+        "Ranjay Krishna‡"
+      ],
+      "year": 2026,
+      "venue": "Preprint",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2602.07845"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/rd-vla/rd-vla"
+        },
+        {
+          "label": "Project",
+          "url": "https://rd-vla.github.io/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "RoboMD: Uncovering Robot Vulnerabilities through Semantic Potential Fields",
+      "authors": [
+        "Som Sagar",
+        "Jiafei Duan",
+        "Sreevishakh Vasudevan",
+        "Yifan Zhou",
+        "Heni Ben Amor",
+        "Dieter Fox",
+        "Ransalu Senanayake"
+      ],
+      "year": 2026,
+      "venue": "ICLR",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2412.02818"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/somsagar07/RoboMD"
+        },
+        {
+          "label": "Project",
+          "url": "https://somsagar07.github.io/RoboMD/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "RoboEval: Where Robotic Manipulation Meets Structured and Scalable Evaluation",
+      "authors": [
+        "Yi Ru Wang",
+        "Carter Ung",
+        "Grant Tannert",
+        "Jiafei Duan",
+        "Josephine Li",
+        "Amy Le",
+        "Rishabh Oswal",
+        "Markus Grotz",
+        "Wilbert Pumacay",
+        "Yuquan Deng",
+        "Ranjay Krishna",
+        "Dieter Fox",
+        "Siddhartha Srinivasa"
+      ],
+      "year": 2026,
+      "venue": "ICRA",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://robo-eval.github.io/media/RoboEval.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Robo-Eval/RoboEval"
+        },
+        {
+          "label": "Project",
+          "url": "https://robo-eval.github.io/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "RoboCade: Gamifying Robot Data Collection",
+      "authors": [
+        "Suvir Mirchandani*",
+        "Mia Tang*",
+        "Jiafei Duan",
+        "Jubayer Ibn Hamid",
+        "Michael Cho",
+        "Dorsa Sadigh"
+      ],
+      "year": 2026,
+      "venue": "ICRA",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://robocade.github.io/static/pdfs/robocade.pdf"
+        },
+        {
+          "label": "Project",
+          "url": "https://robocade.github.io/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "The One RING: A Robotic Indoor Navigation Generalist",
+      "authors": [
+        "Ainaz Eftekhar",
+        "Rose Hendrix",
+        "Luca Weihs",
+        "Jiafei Duan",
+        "Ege Caglar",
+        "Jordi Salvador",
+        "Alvaro Herrasti",
+        "Winson Han",
+        "Eli VanderBilt",
+        "Aniruddha Kembhavi",
+        "Ali Farhadi",
+        "Ranjay Krishna",
+        "Kiana Ehsani",
+        "Kuo-Hao Zeng"
+      ],
+      "year": 2026,
+      "venue": "ICRA",
+      "distinction": "Oral",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://one-ring-policy.allen.ai/"
+        },
+        {
+          "label": "Code",
+          "url": "https://one-ring-policy.allen.ai/"
+        },
+        {
+          "label": "Project",
+          "url": "https://one-ring-policy.allen.ai/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "MolmoAct: Action Reasoning Models that Reason in Space",
+      "authors": [
+        "Jason Lee*§",
+        "Jiafei Duan*§",
+        "Haoquan Fang*§",
+        "Yuquan Deng§",
+        "Shuo Liu§",
+        "Boyang Li",
+        "Bohan Fang",
+        "Jieyu Zhang",
+        "Yi Ru Wang§",
+        "Sangho Lee",
+        "Winson Han",
+        "Wilbert Pumacay",
+        "Angelica Wu",
+        "Rose Hendrix",
+        "Karen Farley",
+        "Eli VanderBilt",
+        "Ali Farhadi",
+        "Dieter Fox§‡",
+        "Ranjay Krishna§‡"
+      ],
+      "year": 2026,
+      "venue": "ICRA",
+      "distinction": "",
+      "awards": [
+        "Rational Robots @ CoRL 2025 Best Paper Award Runner-up",
+        "Data @ CoRL 2025 Best Paper Award Nominee"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2508.07917"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/allenai/MolmoAct"
+        },
+        {
+          "label": "Blog",
+          "url": "https://allenai.org/blog/molmoact"
+        },
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/collections/allenai/molmoact-689697591a3936fba38174d7"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/allenai/MolmoAct-Pretraining-Mixture"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "SAT: Spatial Aptitude Training for Multimodal Language Models",
+      "authors": [
+        "Arijit Ray",
+        "Jiafei Duan",
+        "Reuben Tan",
+        "Dina Bashkirova",
+        "Ross Hendrix",
+        "Kiana Ehsani",
+        "Aniruddha Kembhavi",
+        "Bryan A. Plummer",
+        "Ranjay Krishna‡",
+        "Kuo-Hao Zeng‡",
+        "Kate Saenko‡"
+      ],
+      "year": 2025,
+      "venue": "COLM",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2412.07755"
+        },
+        {
+          "label": "Project",
+          "url": "https://arijitray1993.github.io/SAT/"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/array/SAT"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "GraspMolmo: Generalizable Task-Oriented Grasping via Large-Scale Synthetic Data Generation",
+      "authors": [
+        "Abhay Deshpande",
+        "Yuquan Deng",
+        "Arijit Ray",
+        "Jordi Salvador",
+        "Winson Han",
+        "Jiafei Duan",
+        "Kuo-Hao Zeng",
+        "Yuke Zhu",
+        "Ranjay Krishna",
+        "Rose Hendrix"
+      ],
+      "year": 2025,
+      "venue": "CoRL",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2505.13441"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/abhaybd/GraspMolmo"
+        },
+        {
+          "label": "Project",
+          "url": "https://abhaybd.github.io/GraspMolmo/"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://github.com/abhaybd/GraspMolmo/blob/main/DATA.md"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "PointArena: Probing Multimodal Grounding Through Language-Guided Pointing",
+      "authors": [
+        "Long Cheng*",
+        "Jiafei Duan*",
+        "Yi Ru Wang†",
+        "Ranjay Krishna‡",
+        "Dieter Fox‡"
+      ],
+      "year": 2025,
+      "venue": "Preprint",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2505.09990"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/pointarena/pointarena"
+        },
+        {
+          "label": "Project",
+          "url": "https://pointarena.github.io/"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/PointArena/pointarena-data"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "SAM2Act: Integrating Visual Foundation Model with A Memory Architecture for Robotic Manipulation",
+      "authors": [
+        "Haoquan Fang",
+        "Markus Grotz",
+        "Wilbert Pumacay",
+        "Yi Ru Wang",
+        "Dieter Fox‡",
+        "Ranjay Krishna‡",
+        "Jiafei Duan‡"
+      ],
+      "year": 2025,
+      "venue": "ICML",
+      "distinction": "",
+      "awards": [
+        "RemembeRL @ CoRL 2025 Best Paper Award"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2501.18564"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/sam2act/sam2act"
+        },
+        {
+          "label": "Project",
+          "url": "https://sam2act.github.io/"
+        }
+      ],
+      "selected": true,
+      "source": "https://jiafei1224.github.io/#research",
+      "image": "assets/publications/sam2act.jpg",
+      "media_source": "https://jiafei1224.github.io/images/publications/20250130_sam2act.mp4"
+    },
+    {
+      "title": "AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation",
+      "authors": [
+        "Jiafei Duan",
+        "Wilbert Pumacay",
+        "Nishanth Kumar",
+        "Yi Ru Wang",
+        "Shulin Tian",
+        "Wentao Yuan",
+        "Ranjay Krishna",
+        "Dieter Fox",
+        "Ajay Mandlekar‡",
+        "Yijie Guo‡"
+      ],
+      "year": 2025,
+      "venue": "ICLR",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://aha-vlm.github.io/Aha_paper.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/NVlabs/AHA/tree/main"
+        },
+        {
+          "label": "Project",
+          "url": "https://aha-vlm.github.io/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "Manipulate-Anything: Automating Real-World Robots using Vision-Language Models",
+      "authors": [
+        "Jiafei Duan*",
+        "Wentao Yuan*",
+        "Wilbert Pumacay",
+        "Yi Ru Wang",
+        "Kiana Ehsani",
+        "Dieter Fox",
+        "Ranjay Krishna"
+      ],
+      "year": 2024,
+      "venue": "CoRL",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2406.18915"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Robot-MA/manipulate-anything"
+        },
+        {
+          "label": "Project",
+          "url": "https://robot-ma.github.io/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "RoboPoint: A Vision-Language Model for Spatial Affordance Prediction for Robotics",
+      "authors": [
+        "Wentao Yuan",
+        "Jiafei Duan",
+        "Valts Blukis",
+        "Wilbert Pumacay",
+        "Ranjay Krishna",
+        "Adithyavairavan Murali",
+        "Arsalan Mousavian",
+        "Dieter Fox"
+      ],
+      "year": 2024,
+      "venue": "CoRL",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2406.10721"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/wentaoyuan/RoboPoint"
+        },
+        {
+          "label": "Project",
+          "url": "https://robo-point.github.io/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "EVE: Enabling Anyone to Train Robots Using Augmented Reality",
+      "authors": [
+        "Jun Wang",
+        "Chun-Cheng Chang*",
+        "Jiafei Duan*",
+        "Dieter Fox",
+        "Ranjay Krishna"
+      ],
+      "year": 2024,
+      "venue": "UIST",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2404.06089.pdf"
+        },
+        {
+          "label": "Project",
+          "url": "https://junwang0510.github.io/EVE/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "Octopi: Object Property Reasoning with Large Tactile-Language Models",
+      "authors": [
+        "Samson Yu",
+        "Kelvin Lin",
+        "Anxing Xiao",
+        "Jiafei Duan",
+        "Harold Soh"
+      ],
+      "year": 2024,
+      "venue": "RSS",
+      "distinction": "Oral",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2405.02794"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/clear-nus/octopi"
+        },
+        {
+          "label": "Project",
+          "url": "https://octopi-tactile-lvlm.github.io/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "THE COLOSSEUM: A Benchmark for Evaluating Generalization for Robotic Manipulation",
+      "authors": [
+        "Wilbert Pumacay*",
+        "Ishika Singh*",
+        "Jiafei Duan*",
+        "Ranjay Krishna",
+        "Jesse Thomason",
+        "Dieter Fox"
+      ],
+      "year": 2024,
+      "venue": "RSS",
+      "distinction": "Oral",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2402.08191.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://robot-colosseum.readthedocs.io/en/latest/overview.html"
+        },
+        {
+          "label": "Project",
+          "url": "https://robot-colosseum.github.io/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "Selective Visual Representations Improve Convergence and Generalization for Embodied AI",
+      "authors": [
+        "Ainaz Eftekhar*",
+        "Kuo-Hao Zeng*",
+        "Jiafei Duan",
+        "Ali Farhadi",
+        "Ani Kembhavi",
+        "Ranjay Krishna"
+      ],
+      "year": 2024,
+      "venue": "ICLR",
+      "distinction": "Spotlight",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2311.04193.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/allenai/procthor-rl"
+        },
+        {
+          "label": "Project",
+          "url": "https://embodied-codebook.github.io/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "NEWTON: Are Large Language Models Capable of Physical Reasoning?",
+      "authors": [
+        "Yi Ru Wang",
+        "Jiafei Duan",
+        "Dieter Fox",
+        "Siddhartha Srinivasa"
+      ],
+      "year": 2023,
+      "venue": "EMNLP",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2310.07018.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/NewtonReasoning/Newton"
+        },
+        {
+          "label": "Project",
+          "url": "https://newtonreasoning.github.io/"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/NEWTONReasoning/NEWTON/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "AR2-D2: Training a Robot Without a Robot",
+      "authors": [
+        "Jiafei Duan",
+        "Yi Ru Wang",
+        "Mohit Shridhar",
+        "Dieter Fox",
+        "Ranjay Krishna"
+      ],
+      "year": 2023,
+      "venue": "CoRL",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2306.13818"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/jiafei1224/AR2-D2"
+        },
+        {
+          "label": "Project",
+          "url": "http://ar2d2.site/"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "A Benchmark for Modeling Violation-of-Expectation in Physical Reasoning Across Event Categories",
+      "authors": [
+        "Arijit Dasgupta",
+        "Jiafei Duan",
+        "Marcelo Ang",
+        "Yi Lin",
+        "Su-Hua Wang",
+        "Renée Baillargeon",
+        "Cheston Tan"
+      ],
+      "year": 2023,
+      "venue": "CogSci",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2111.08826"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/arijitnoobstar/voe_physical_reasoning"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://github.com/jiafei1224/AVoE"
+        }
+      ],
+      "selected": false,
+      "source": "https://arxiv.org/abs/2111.08826"
+    },
+    {
+      "title": "Good Time to Ask: A Learning Framework for Asking for Help in Embodied Visual Navigation",
+      "authors": [
+        "Jenny Zhang",
+        "Samson Yu",
+        "Jiafei Duan",
+        "Cheston Tan"
+      ],
+      "year": 2023,
+      "venue": "Ubiquitous Robots",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2206.10606"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/jennyzzt/good_time_to_ask"
+        }
+      ],
+      "selected": false,
+      "source": "https://arxiv.org/abs/2206.10606"
+    },
+    {
+      "title": "PIP: Physical Interaction Prediction via Mental Simulation with Span Selection",
+      "authors": [
+        "Jiafei Duan*",
+        "Samson Yu*",
+        "Soujanya Poria",
+        "Bihan Wen",
+        "Cheston Tan"
+      ],
+      "year": 2022,
+      "venue": "ECCV",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2109.04683.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/SamsonYuBaiJian/pip"
+        },
+        {
+          "label": "Project",
+          "url": "https://sites.google.com/view/piphysics/home"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "A Survey on Machine Learning Approaches for Modelling Intuitive Physics",
+      "authors": [
+        "Jiafei Duan*",
+        "Arijit Dasgupta*",
+        "Jason Fischer",
+        "Cheston Tan"
+      ],
+      "year": 2022,
+      "venue": "IJCAI",
+      "distinction": "Oral",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/pdf/2202.06481.pdf"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/jiafei1224/awesome-intuitive-physics-ai"
+        },
+        {
+          "label": "Video",
+          "url": "https://ijcai-22.org/video/?vid=38985430"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "A Survey of Embodied AI: From Simulators to Research Tasks",
+      "authors": [
+        "Jiafei Duan",
+        "Samson Yu",
+        "Hui Li Tan",
+        "Hongyuan Zhu",
+        "Cheston Tan"
+      ],
+      "year": 2022,
+      "venue": "IEEE TETCI",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://ieeexplore.ieee.org/document/9687596"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    },
+    {
+      "title": "BOSS: A Benchmark for Human Belief Prediction in Object-context Scenarios",
+      "authors": [
+        "Jiafei Duan",
+        "Samson Yu",
+        "Nicholas Tan",
+        "Li Yi",
+        "Cheston Tan"
+      ],
+      "year": 2022,
+      "venue": "Preprint",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2206.10665"
+        }
+      ],
+      "selected": false,
+      "source": "https://arxiv.org/abs/2206.10665"
+    },
+    {
+      "title": "ABCDE: An Agent-Based Cognitive Development Environment",
+      "authors": [
+        "Jieyi Ye",
+        "Jiafei Duan",
+        "Samson Yu",
+        "Bihan Wen",
+        "Cheston Tan"
+      ],
+      "year": 2022,
+      "venue": "CVPR Workshop",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2206.04909"
+        }
+      ],
+      "selected": false,
+      "source": "https://arxiv.org/abs/2206.04909"
+    },
+    {
+      "title": "AVoE: A Synthetic 3D Dataset on Understanding Violation of Expectation for Artificial Cognition",
+      "authors": [
+        "Arijit Dasgupta",
+        "Jiafei Duan",
+        "Marcelo H. Ang Jr",
+        "Cheston Tan"
+      ],
+      "year": 2021,
+      "venue": "NeurIPS Workshop",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2110.05836"
+        }
+      ],
+      "selected": false,
+      "source": "https://arxiv.org/abs/2110.05836"
+    },
+    {
+      "title": "SPACE: A Simulator for Physical Interactions and Causal Learning in 3D Environments",
+      "authors": [
+        "Jiafei Duan",
+        "Samson Yu",
+        "Cheston Tan"
+      ],
+      "year": 2021,
+      "venue": "ICCV Workshop",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2108.06180"
+        }
+      ],
+      "selected": false,
+      "source": "https://arxiv.org/abs/2108.06180"
+    },
+    {
+      "title": "ActioNet: Interactive End-to-End Platform for Task-Based Data Collection and Augmentation in 3D Environment",
+      "authors": [
+        "Jiafei Duan",
+        "Samson Yu",
+        "Hui Li Tan",
+        "Cheston Tan"
+      ],
+      "year": 2020,
+      "venue": "ICIP",
+      "distinction": "",
+      "awards": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2010.01357"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/SamsonYuBaiJian/actionet"
+        },
+        {
+          "label": "Video",
+          "url": "https://www.youtube.com/watch?v=nZAegJgGe8E"
+        }
+      ],
+      "selected": false,
+      "source": "https://jiafei1224.github.io/#research"
+    }
+  ]
+}

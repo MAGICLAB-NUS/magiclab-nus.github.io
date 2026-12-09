@@ -1,477 +1,547 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MAGIC Lab</title>
-    <meta
-      name="description"
-      content="MAGIC Lab — Manipulation and General Intelligence Control."
-    />
-    <link rel="canonical" href="https://magic-ailab.github.io/" />
-    <meta property="og:title" content="MAGIC Lab" />
-    <meta
-      property="og:description"
-      content="Manipulation and General Intelligence Control — research in robot manipulation, embodied AI, and general-purpose control."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://duanjiafei.com/" />
-    <meta
-      property="og:image"
-      content="https://magiclab-nus.github.io/profile-jiafei.jpg"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="top-bar"></div>
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="brand" href="#top">
-          <img class="brand-logo" src="magic-logo.png" alt="MAGIC Lab logo" />
-          <span class="brand-subtitle">Manipulation and General Intelligence Control</span>
-        </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open menu">
-          Menu
-        </button>
-        <nav class="site-nav">
-          <a href="#about">Home</a>
-          <a href="#research">Research</a>
-          <a href="#publications">Publications</a>
-          <a href="#team">Team</a>
-          <a href="#robots">Robots</a>
-          <a href="#join">Join Us</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
-    </header>
-
-    <main id="top">
-      <section class="hero">
-        <div class="container hero-grid">
-          <div class="hero-copy" id="about">
-            <p class="section-kicker">Welcome to MAGIC Lab</p>
-            <p class="lead">
-              The MAGIC Lab at the
-              <a href="https://www.comp.nus.edu.sg/" target="_blank" rel="noopener noreferrer">
-                National University of Singapore, School of Computing
-              </a>,
-              was established in 2026 and is led by Assistant Professor
-              <a href="https://jiafei1224.github.io/" target="_blank" rel="noopener noreferrer">
-                Jiafei Duan
-              </a>.
-              At MAGIC Lab, we study how to develop robotic intelligence that can perceive,
-              reason, and act in complex physical environments, with the goal of creating
-              real-world economic and societal impact through our research. We focus on a
-              fundamental question: what are the essential building blocks needed to bring AI into
-              the physical world and make it ready for deployment?
-            </p>
-            <p class="lead lead-secondary">
-              Our research interests span MLLM reasoning, 3D vision, robot learning, simulation, dexterous manipulation, cross-embodiment learning and more.
-            </p>
-            <div class="hero-links">
-              <a class="text-link" href="#publications">Selected Publications</a>
-              <a class="text-link" href="#join">Open Positions</a>
-            </div>
-          </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MAGIC Lab — Robot Learning & Embodied AI at NUS</title>
+  <meta name="description" content="MAGIC Lab at the National University of Singapore. We build robotic intelligence that perceives, reasons, and acts in the physical world." />
+  <meta name="theme-color" content="#f8f9fb" />
+  <link rel="canonical" href="https://magiclab-nus.github.io/" />
+  <meta property="og:title" content="MAGIC Lab — Intelligence for the physical world" />
+  <meta property="og:description" content="Robot learning, embodied AI, and general-purpose manipulation at NUS School of Computing." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://magiclab-nus.github.io/" />
+  <meta property="og:image" content="https://magiclab-nus.github.io/group-photo-2026-11.jpg" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="MAGIC Lab home"><img src="magic-logo.png" width="1400" height="350" alt="MAGIC Lab" /><span>NUS · SCHOOL OF COMPUTING</span></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span>Menu</span><span aria-hidden="true">☰</span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#research">Research</a><a href="#publications">Publications</a><a href="#team">People</a><a href="#robots">Robots</a><a class="nav-join" href="#join">Join us <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy" id="about">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> MAGIC LAB / NATIONAL UNIVERSITY OF SINGAPORE</p>
+          <h1 id="hero-title">Intelligence for<br>the <span>physical world.</span></h1>
+          <p class="hero-description">We teach robots to perceive, reason, and act.<br class="desktop-break"> Building the foundations of embodied intelligence, from learning in simulation to doing in the real world.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#publications">Explore our research <span aria-hidden="true">↗</span></a><a class="plain-link" href="#join">Build with us <span aria-hidden="true">→</span></a></div>
+          <p class="hero-affiliation">Led by <a href="https://jiafei1224.github.io/">Jiafei Duan</a> · NUS School of Computing</p>
         </div>
-      </section>
-
-      <section class="content-section">
-        <div class="container content-stack">
-          <section class="section-block join-highlight" id="join">
-            <h2>Join Us</h2>
-            <p>
-              I am actively recruiting for <strong>multiple paid, full-time Research Engineer
-              and Research Assistant positions</strong> at MAGIC Lab, National University of
-              Singapore (NUS), focused on frontier research in robotics. If you are excited
-              about bringing AI into the physical world through robotics, I would love to hear
-              from you.
-            </p>
-            <p class="join-apply">
-              <a class="apply-button" href="https://forms.gle/2XWxqKgmFtHRFzrQ8">Apply here</a>
-            </p>
-            <p>
-              Robotics experience is welcome but not required. Reach out by email after filling
-              out the application form above.
-            </p>
-            <div class="phd-openings">
-              <h3>PhD Openings</h3>
-              <p>
-                I will be looking to recruit <strong>two PhD students for the upcoming
-                admissions cycle</strong> at MAGIC Lab, NUS.
-              </p>
-              <p class="join-apply">
-                <a class="apply-button" href="https://www.comp.nus.edu.sg/programmes/pg/phdcs/application/" aria-label="Apply here for PhD admission">Apply here</a>
-              </p>
-            </div>
-          </section>
-
-          <section class="section-block join-highlight why-section" id="why-singapore">
-            <h2>Why Singapore and Me?</h2>
-            <h3>Why choose Singapore for your research journey?</h3>
-            <ul class="why-list">
-              <li>
-                <strong>Industry</strong>: Many industry and tech companies in AI are setting up
-                shops in Singapore for research, for example Google, Meta, NVIDIA, and more.
-              </li>
-              <li>
-                <strong>Startups</strong>: Many startups in robotics are also opening HQs or
-                offices here: Unitree, Sharpa, Cortex AI, and many more.
-              </li>
-              <li>
-                <strong>Academia</strong>: We have many globally recognized researchers in AI and
-                Robotics based here.
-              </li>
-              <li>
-                <strong>Environment</strong>: Singapore is one of the nicest, safest, and most
-                promising countries to live in. It's a major global hub, with strong government
-                support for embodied AI and physical AI through the NRP (National Robotics
-                Programme).
-              </li>
-            </ul>
-            <h3>But why me?</h3>
-            <p>Join me to find out!</p>
-          </section>
-          <section class="section-block" id="news">
-            <h2>News</h2>
-            <ul class="news-list">
-              <li><strong>Now</strong> MAGIC Lab is actively recruiting across levels!</li>
-              <li><strong>2026</strong> MolmoAct2 released for real-world deployment research.</li>
-              <li><strong>2025</strong> MolmoSpace accepted to RSS 2026.</li>
-            </ul>
-          </section>
-
-          <div class="content-row content-row-full">
-            <section class="section-block publications-wide" id="publications">
-              <h2>Publications</h2>
-              <p>
-                Full publication list adapted from
-                <a href="https://scholar.google.com/citations?user=d1WCSJIAAAAJ" target="_blank" rel="noreferrer">
-                  Jiafei Duan's publications page
-                </a>.
-              </p>
-              <div class="publication-list publication-scroll">
-                <article class="publication">
-                  <p class="publication-title">Grounded Action Model: 3D Grounding as a Foundation for Robotics</p>
-                  <p class="publication-meta">Gehao Zhang, Weikai Huang, Shailesh Shailesh, Yiyan Peng, Jiafei Duan, Ranjay Krishna</p>
-                  <p class="publication-venue">2026</p>
-                  <p>Grounded Action Models use 3D object grounding to help robot policies identify targets and act robustly across tasks, scene changes, and embodiments.</p>
-                  <p class="publication-links">
-                    <a href="https://grounded-action-model.github.io/" target="_blank" rel="noreferrer">Project</a>
-                  </p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">Reflex: Visually Grounded Reactive Humanoid Control</p>
-                  <p class="publication-meta">Taoyang Jia, Weikai Huang, Linxin Song, Jared Darlington, Jieyu Zhao, Yue Wang, Jiafei Duan, Zhongzheng Ren, Ranjay Krishna</p>
-                  <p class="publication-venue">2026</p>
-                  <p>Reflex enables a humanoid robot to catch human-thrown boxes by combining egocentric RGB-D perception, object-motion estimation, and whole-body control.</p>
-                  <p class="publication-links">
-                    <a href="https://toberj.github.io/reflex/" target="_blank" rel="noreferrer">Project</a> ·
-                    <a href="https://arxiv.org/abs/2610.12772" target="_blank" rel="noreferrer">Paper</a>
-                  </p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models</p>
-                  <p class="publication-meta">Jianman Lin, Shailesh Shailesh, Zhongyi Luo, Jiafei Duan</p>
-                  <p class="publication-venue">ArXiv, 2026</p>
-                  <p class="publication-links">
-                    <a href="https://magiclab-nus.github.io/LIT/static/paper/LIT.pdf" target="_blank" rel="noreferrer">Paper</a> ·
-                    <a href="https://github.com/MAGICLAB-NUS/LIT" target="_blank" rel="noreferrer">Code</a> ·
-                    <a href="https://magiclab-nus.github.io/LIT/" target="_blank" rel="noreferrer">Project</a>
-                  </p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">SAM2Act: Integrating Visual Foundation Model with A Memory Architecture for Robotic Manipulation</p>
-                  <p class="publication-meta">Haoquan Fang, Markus Grotz, Wilbert Pumacay, Yi Ru Wang, Dieter Fox, Ranjay Krishna, Jiafei Duan</p>
-                  <p class="publication-venue">ArXiv, 2025</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">AHA: A Vision-Language-Model for Detecting and Reasoning over Failures in Robotic Manipulation</p>
-                  <p class="publication-meta">Jiafei Duan, Wilbert Pumacay, Nishanth Kumar, Yi Ru Wang, Shulin Tian, Wentao Yuan, Ranjay Krishna, Dieter Fox, Ajay Mandlekar, Yijie Guo</p>
-                  <p class="publication-venue">ICLR, 2025</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">SAT: Spatial Aptitude Training for Multimodal Language Models</p>
-                  <p class="publication-meta">Arijit Ray, Jiafei Duan, Reuben Tan, Dina Bashkirova, Ross Hendrix, Kiana Ehsani, Aniruddha Kembhavi, Bryan A. Plummer, Ranjay Krishna, Kuo-Hao Zeng, Kate Saenko</p>
-                  <p class="publication-venue">ArXiv, 2024</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">Manipulate-Anything: Automating Real-World Robots using Vision-Language Models</p>
-                  <p class="publication-meta">Jiafei Duan, Wentao Yuan, Wilbert Pumacay, Yi Ru Wang, Kiana Ehsani, Dieter Fox, Ranjay Krishna</p>
-                  <p class="publication-venue">CoRL, 2024</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">RoboPoint: A Vision-Language Model for Spatial Affordance Prediction for Robotic</p>
-                  <p class="publication-meta">Wentao Yuan, Jiafei Duan, Valts Blukis, Wilbert Pumacay, Ranjay Krishna, Adithyavairavan Murali, Arsalan Mousavian, Dieter Fox</p>
-                  <p class="publication-venue">CoRL, 2024</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">EVE: Enabling Anyone to Train Robot using Augmented Reality</p>
-                  <p class="publication-meta">Jun Wang, Chun-Cheng Chang, Jiafei Duan, Dieter Fox, Ranjay Krishna</p>
-                  <p class="publication-venue">UIST, 2024</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">Octopi: Object Property Reasoning with Large Tactile-Language Models</p>
-                  <p class="publication-meta">Samson Yu, Kelvin Lin, Anxing Xiao, Jiafei Duan, Harold Soh</p>
-                  <p class="publication-venue">RSS, 2024</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">THE COLOSSEUM: A Benchmark for Evaluating Generalization for Robotic Manipulation</p>
-                  <p class="publication-meta">Jiafei Duan, Ishika Singh, Wibert Pumacay, Ranjay Krishna, Jesse Thomason, Dieter Fox</p>
-                  <p class="publication-venue">RSS, 2024</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">Selective Visual Representations Improve Convergence and Generalization for Embodied-AI</p>
-                  <p class="publication-meta">Ainaz Eftekhar, Kuo-Hao Zeng, Jiafei Duan, Ali Farhadi, Ani Kembhavi, Ranjay Krishna</p>
-                  <p class="publication-venue">ICLR, 2024</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">NEWTON: Are Language models Capable of Physical Reasoning</p>
-                  <p class="publication-meta">Yi Ru Wang, Jiafei Duan, Dieter Fox, Siddhartha Srinivasa</p>
-                  <p class="publication-venue">EMNLP Findings, 2023</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">AR2-D2:Training a Robot Without a Robot</p>
-                  <p class="publication-meta">Jiafei Duan, Yi Ru Wang, Mohit Shridhar, Dieter Fox, Ranjay Krishna</p>
-                  <p class="publication-venue">CoRL, 2023</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">BOSS: A Benchmark for Human Belief Prediction in Object-context Scenarios</p>
-                  <p class="publication-meta">Jiafei Duan, Samson Yu, Nicholas Tan, Li Yi, Cheston Tan</p>
-                  <p class="publication-venue">ArXiv Preprint</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">Good Time to Ask: A Learning Framework for Asking for Help in Embodied Visual Navigation</p>
-                  <p class="publication-meta">Jenny Zhang, Samson Yu, Jiafei Duan, Cheston Tan</p>
-                  <p class="publication-venue">Ubiquitous Robots, 2023</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">A Benchmark for Modeling Violation-of-Expectation in Physical Reasoning Across Event Categories</p>
-                  <p class="publication-meta">Arijit Dasgupta, Jiafei Duan, Marcelo Ang, Yi Lin, Su-Hua Wang, Renee Baillargeon, Cheston Tan</p>
-                  <p class="publication-venue">CogSci, 2023</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">ABCDE: An Agent-Based Cognitive Development Environment</p>
-                  <p class="publication-meta">Jieyi Ye, Jiafei Duan, Samson Yu, Bihan Wen, Cheston Tan</p>
-                  <p class="publication-venue">CVPR Workshop, 2022</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">A Survey on Machine Learning Approaches for Modelling Intuitive Physics</p>
-                  <p class="publication-meta">Jiafei Duan, Arijit Dasgupta, Jason Fischer, Cheston Tan</p>
-                  <p class="publication-venue">IJCAI-ECCAI, 2022</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">PIP: Physical Interaction Prediction via Mental Simulation with Span Selection</p>
-                  <p class="publication-meta">Jiafei Duan, Samson Yu, Soujanya Poria, Bihan Wen, Cheston Tan</p>
-                  <p class="publication-venue">ECCV, 2022</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">AVoE: A Synthetic 3D Dataset on Understanding Violation of Expectation for Artificial Cognition</p>
-                  <p class="publication-meta">Arijit Dasgupta, Jiafei Duan, Marcelo H. Ang Jr, Cheston Tan</p>
-                  <p class="publication-venue">NeurIPS Workshop, 2021</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">SPACE: A Simulator for Physical Interactions and Causal Learning in 3D Environments</p>
-                  <p class="publication-meta">Jiafei Duan, Samson Yu, Cheston Tan</p>
-                  <p class="publication-venue">ICCV Workshop, 2021</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">A Survey of Embodied AI: From Simulators to Research Tasks</p>
-                  <p class="publication-meta">Jiafei Duan, Samson Yu, Tan Hui Li, Hongyuan Zhu, Cheston Tan</p>
-                  <p class="publication-venue">IEEE Transactions on Emerging Topics in Computational Intelligence</p>
-                </article>
-                <article class="publication">
-                  <p class="publication-title">ActioNet: An Interactive End-to-End Platform for Tasked-Based Data Collection and Augmentation in 3D Environment</p>
-                  <p class="publication-meta">
-                    Jiafei Duan, Samson Yu, Tan Hui Li, Cheston Tan
-                  </p>
-                  <p class="publication-venue">ICIP, 2020</p>
-                </article>
-              </div>
-            </section>
-          </div>
-
-          <section class="section-block" id="team">
-            <h2>Team</h2>
-            <div class="team-card">
-              <div class="team-pi">
-                <img
-                  class="pi-photo"
-                  src="profile-jiafei.jpg"
-                  alt="Portrait of Jiafei Duan"
-                />
-                <div class="team-copy">
-                  <p class="team-role">Director</p>
-                  <h3>Jiafei Duan</h3>
-                  <p>
-                    Jiafei Duan is an assistant professer under the Presidential Young
-                    Professorship scheme at the National University of Singapore School of Computing. He did his PhD in Robotics and AI at the Paul G. Allen School of
-                    Computer Science & Engineering at the University of Washington, under co-advised by
-                    Ranjay Krishna and Dieter Fox. 
-                  </p>
-                  <ul class="profile-links">
-                    <li><a href="https://jiafei1224.github.io/" target="_blank" rel="noreferrer">Website</a></li>
-                    <li><a href="https://scholar.google.com/citations?user=d1WCSJIAAAAJ&hl=en&oi=ao" target="_blank" rel="noreferrer">Google Scholar</a></li>
-                    <li><a href="https://twitter.com/djiafei?lang=en" target="_blank" rel="noreferrer">X</a></li>
-                    <li><a href="https://drive.google.com/file/d/17oHfdLy0eeUMZiQHMMS4u1fo0RSlclIq/view?usp=drive_link" target="_blank" rel="noreferrer">CV / Resume</a></li>
-                  </ul>
-                  <p class="contact-line">Contact: duanj1 [at] nus.edu.sg</p>
-                </div>
-              </div>
-
-              <div class="team-members">
-                <div class="member-group">
-                  <h3>Current</h3>
-                  <h4 class="member-subtitle">PhDs</h4>
-                  <ul class="member-list">
-                    <li><a href="https://orcid.org/0009-0008-2042-7542" target="_blank" rel="noreferrer">Keerthi Vasan Murugan</a></li>
-                    <li><a href="https://scholar.google.com/citations?user=1RyWgLgAAAAJ&hl=en" target="_blank" rel="noreferrer">Tan Sang Nguyen</a></li>
-                    <li><a href="https://mayurdeshmukh10.github.io/" target="_blank" rel="noreferrer">Mayur Deshmukh</a></li>
-                    <li><a href="https://scholar.google.com/citations?user=7lT8oQsAAAAJ&hl=en" target="_blank" rel="noreferrer">Minghui Lin</a></li>
-                  </ul>
-                  <h4 class="member-subtitle">Postdoc</h4>
-                  <ul class="member-list">
-                    <li><a href="https://scholar.google.com/citations?user=iUUpAswAAAAJ&hl=zh-CN" target="_blank" rel="noreferrer">Zichen Geng</a></li>
-                  </ul>
-                  <h4 class="member-subtitle">Research Assistant</h4>
-                  <ul class="member-list">
-                    <li><a href="https://shailes-h.github.io/">Shailesh</a></li>
-                    <li><a href="https://yichatani.github.io/" target="_blank" rel="noreferrer">Yicheng Ma</a></li>
-                  </ul>
-                  <h4 class="member-subtitle">Master/Undergrad</h4>
-                  <ul class="member-list">
-                    <li><a href="https://www.linkedin.com/in/jianuo-jiang-031112-nicole/" target="_blank" rel="noreferrer">Jiang Jianuo</a> (Master)</li>
-                    <li><a href="https://scholar.google.com/citations?user=WskJ5W0AAAAJ&hl=zh-CN" target="_blank" rel="noreferrer">Xuanwei Liu</a> (Master)</li>
-                    <li><a href="https://www.linkedin.com/in/zhongyi-luo-7ba37124a/" target="_blank" rel="noreferrer">Zhongyi Luo</a> (Master)</li>
-                    <li><a href="https://www.linkedin.com/in/ruiyi-chen-nus" target="_blank" rel="noreferrer">Ruiyi Chen</a> (Master)</li>
-                    <li><a href="https://lalayang123456-ctrl.github.io/" target="_blank" rel="noreferrer">Gang Yang</a> (Master)</li>
-                  </ul>
-                  <h4 class="member-subtitle">Visiting Students</h4>
-                  <ul class="member-list">
-                    <li><a href="https://zhaofangguo.github.io/homepage/" target="_blank" rel="noreferrer">Fangguo Zhao</a> (PhD)</li>
-                    <li><a href="https://jianmanlincjx.github.io/Jianman-lin.github.io/" target="_blank" rel="noreferrer">Jianman Lin</a> (Master)</li>
-                  </ul>
-                </div>
-                <div class="member-group">
-                  <h3>Alumni</h3>
-                  <ul class="member-list">
-                    <li><a href="https://hq-fang.github.io/">Haoquan Fang</a> (Stanford PhD)</li>
-                    <li><a href="https://shuoliu1024.github.io/">Shuo Liu</a> (Research Engineer at Cortex AI)</li>
-                    <li><a href="https://xsl.ing/">Shanli Xing</a> (CMU PhD)</li>
-                    <li><a href="https://junwang0510.github.io/">Jun Wang (2023-2024)</a> SWE Google</li>
-                    <li>Ye Jie (2021-2022) SWE at Shopee</li>
-                    <li><a href="https://wpumacay.github.io/">Wilbert Pumacay (2023-2025)</a> AI2 Predoctoral Investigator</li>
-                    <li><a href="https://arijitdasgupta.com/">Arijit Dasgupta (2021-2022)</a> MIT PhD</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          <section class="section-block" id="robots">
-            <h2>Lab Robots</h2>
-            <div class="robot-grid">
-              <div class="robot-card">
-                <img src="robot-flexiv-rizon-4s.png" alt="Flexiv Rizon 4s robot arm" />
-                <h3>Flexiv Rizon 4s</h3>
-              </div>
-              <div class="robot-card">
-                <img src="robot-so-101.jpg" alt="SO-101 robot arms" />
-                <h3>SO-101</h3>
-              </div>
-              <div class="robot-card">
-                <img src="robot-yams.webp" alt="MolmoAct2 YAMS dual-arm rig" />
-                <h3>MolmoAct2 YAMS</h3>
-              </div>
-              <div class="robot-card">
-                <img src="robot-g1.png" alt="G1 humanoid robot" />
-                <h3>G1</h3>
-              </div>
-              <div class="robot-card">
-                <img src="robot-openyam.png" alt="OpenYAM dual-arm robot" />
-                <h3>OpenYAM</h3>
-              </div>
-              <div class="robot-card">
-                <img src="robot-franka-fr3.png" alt="Franka FR3 robot arm" />
-                <h3>Franka FR3</h3>
-              </div>
-              <div class="robot-card">
-                <img src="robot-flexiv-enlight.png" alt="Flexiv Enlight robot arm" />
-                <h3>Flexiv Enlight</h3>
-              </div>
-              <div class="robot-card">
-                <img src="robot-sharpa-hands.png" alt="Sharpa robotic hand" />
-                <h3>Sharpa Hands</h3>
-              </div>
-            </div>
-            <p class="robot-more">More to come.</p>
-          </section>
-        </div>
-      </section>
-
-      <section class="bottom-section" id="join">
-        <div class="container">
-          <div class="bottom-grid">
-            <div class="visitor-card bottom-card">
-              <h2 id="group-photo-heading">Group Photo</h2>
-              <div class="photo-carousel" role="region" aria-roledescription="carousel" aria-labelledby="group-photo-heading">
-                <div class="photo-track" id="group-photo-track" tabindex="0" aria-label="Group photos. Swipe or use the arrow keys to browse.">
-                  <div class="photo-slide" role="group" aria-roledescription="slide" aria-label="1 of 2: Latest group photo">
-                    <img src="group-photo-2026-11.jpg" alt="MAGIC Lab members gathered around a table for a group dinner" width="4032" height="3024" loading="lazy" />
-                  </div>
-                  <div class="photo-slide" role="group" aria-roledescription="slide" aria-label="2 of 2: Previous group photo">
-                    <img src="ca.png" alt="MAGIC Lab's previous group photo" width="4032" height="3024" loading="lazy" />
-                  </div>
-                </div>
-                <div class="photo-controls" hidden>
-                  <button type="button" class="photo-arrow" data-photo-prev aria-label="Previous group photo" aria-controls="group-photo-track">&#8592;</button>
-                  <div class="photo-pagination">
-                    <div class="photo-dots" role="group" aria-label="Choose a group photo">
-                      <button type="button" class="photo-dot" data-photo-index="0" aria-label="Show latest group photo" aria-pressed="true" aria-controls="group-photo-track"><span></span></button>
-                      <button type="button" class="photo-dot" data-photo-index="1" aria-label="Show previous group photo" aria-pressed="false" aria-controls="group-photo-track"><span></span></button>
-                    </div>
-                    <span class="photo-status" aria-live="polite" aria-atomic="true">1 / 2 · Latest group photo</span>
-                  </div>
-                  <button type="button" class="photo-arrow" data-photo-next aria-label="Next group photo" aria-controls="group-photo-track">&#8594;</button>
-                </div>
-              </div>
-            </div>
-
-            <div class="visitor-card bottom-card">
-              <h2>Global Visitors</h2>
-              <p>Where MAGIC Lab visitors are coming from.</p>
-              <img
-                class="visitor-counter"
-                src="https://github-visitor-counter-tau.vercel.app/api?repo=MAGIC-AILab/magic-ailab.github.io&theme=github&columns=4&maxflags=12&label=Visitors&showcount=true"
-                alt="Visitor counter showing countries of visitors to the MAGIC Lab website"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer" id="contact">
-      <div class="container footer-inner">
-        <div>
-          <p class="footer-title">MAGIC Lab</p>
-          <p>Manipulation and General Intelligence Control</p>
-          <p>National University of Singapore, School of Computing</p>
-        </div>
-        <div>
-          <p><a href="mailto:duanj1@nus.edu.sg">duanj1@nus.edu.sg</a></p>
-          <p>Singapore</p>
-          <p>Last updated <span id="current-year"></span></p>
+        <div class="hero-visual">
+          <div class="visual-topline"><span><span class="status-dot" aria-hidden="true"></span> RESEARCH IN ACTION</span><span>01 / FORCE2ACT</span></div>
+          <div class="hero-video-wrap"><video id="hero-video" muted loop playsinline preload="none" poster="assets/publications/force2act.jpg" aria-label="Force2Act robot demonstrations of compliant manipulation"><source data-src="assets/media/force2act-demo.mp4" type="video/mp4" /></video><button class="video-toggle" type="button" aria-controls="hero-video" aria-label="Play research demo" hidden><span aria-hidden="true">▶</span> Play demo</button></div>
+          <a class="visual-caption" href="https://magiclab-nus.github.io/Force2Act/"><span><strong>Learning to act. Learning to feel.</strong><small>Force-aware, compliant robot manipulation.</small></span><span class="circle-arrow" aria-hidden="true">↗</span></a>
+          <div class="visual-bottomline"><span>PERCEIVE</span><span aria-hidden="true">→</span><span>REASON</span><span aria-hidden="true">→</span><span>ACT</span></div>
         </div>
       </div>
-    </footer>
+      <div class="container recruiting-strip"><span class="recruiting-label">WE’RE GROWING</span><p>Curious minds. Ambitious research. Real robots.</p><a href="#join">Explore open positions <span aria-hidden="true">↗</span></a></div>
+    </section>
 
-    <script src="script.js"></script>
-  </body>
+    <section class="section container" id="research" aria-labelledby="research-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / OUR RESEARCH</p><h2 id="research-title">From perception to possibility.</h2></div><p>We study the building blocks of robotic intelligence: how machines understand the world, learn useful skills, and put them into practice.</p></div>
+      <div class="research-grid">
+        <article class="research-area"><div class="research-number">01 <span aria-hidden="true">↗</span></div><h3>Foundation models<br>for action</h3><p>Connecting vision, language, and action to build robots that reason and generalize across tasks and embodiments.</p><a href="https://github.com/allenai/molmoact2">MolmoAct2 <span aria-hidden="true">↗</span></a></article>
+        <article class="research-area"><div class="research-number">02 <span aria-hidden="true">↗</span></div><h3>Dexterous & compliant<br>manipulation</h3><p>Learning coordinated, contact-aware skills that let robots interact with the complexity of the physical world.</p><a href="https://magiclab-nus.github.io/Force2Act/">Force2Act <span aria-hidden="true">↗</span></a></article>
+        <article class="research-area"><div class="research-number">03 <span aria-hidden="true">↗</span></div><h3>Data, simulation<br>& evaluation</h3><p>Building open datasets and benchmarks to train, test, and understand physical intelligence at scale.</p><a href="https://robocolosseum.ai/">RoboColosseum <span aria-hidden="true">↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="news-band" id="news" aria-label="Latest from the lab"><div class="container news-inner"><div><p class="eyebrow">LATEST FROM THE LAB</p><h2>What’s new.</h2></div><div class="news-items"><article><time datetime="2026-11">NOV 2026</time><a href="https://omniact.github.io/">OmniAct: one policy, one million embodiments. <span aria-hidden="true">↗</span></a></article><article><time datetime="2026-11">NOV 2026</time><a href="https://magiclab-nus.github.io/Force2Act/">Introducing Force2Act and force-aware manipulation. <span aria-hidden="true">↗</span></a></article><article><time datetime="2026-11">NOV 2026</time><a href="https://magiclab-nus.github.io/BiCAT/">BiCAT: coordinated learning for two robot arms. <span aria-hidden="true">↗</span></a></article></div></div></section>
+
+    <section class="section container" id="publications" aria-labelledby="publications-title">
+      <div class="section-heading"><div><p class="eyebrow">02 / PUBLICATIONS</p><h2 id="publications-title">Ideas into action.</h2></div><a class="plain-link" href="https://scholar.google.com/citations?user=d1WCSJIAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a></div>
+      <p class="section-intro">Recent work from our lab and collaborators, alongside the research that brought us here.</p>
+      <div class="publication-controls" hidden>
+        <div class="publication-tabs" role="group" aria-label="Publication selection"><button type="button" data-view="selected" aria-pressed="true">Selected work</button><button type="button" data-view="all" aria-pressed="false">All publications</button></div>
+        <div class="publication-search"><label class="sr-only" for="publication-query">Search publications by title, author, or venue</label><span aria-hidden="true">⌕</span><input id="publication-query" type="search" placeholder="Search title, author, or venue" autocomplete="off" /></div>
+        <label class="year-filter"><span class="sr-only">Filter by year</span><select id="publication-year" aria-label="Filter by year"><option value="all">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option></select></label>
+      </div>
+      <div class="publication-meta-line"><p id="publication-count" role="status" aria-live="polite">48 publications</p><span>Updated December 2026</span></div>
+      <div id="publication-list" class="publication-list">
+<!-- PUBLICATIONS:START -->
+        <article class="publication" data-year="2026" data-selected="true" data-search="OmniAct: One Policy, One Million Embodiments Xiang Fan* Yuheng Wang* Jiayuan Yan Bohan Fang Wisdom Oluchi Ikezogwo Ainaz Eftekhar Max Argus Zhongzheng Ren Jiafei Duan Ranjay Krishna Preprint 2026">
+          <a class="pub-media" href="https://omniact.github.io/" aria-label="View OmniAct: One Policy, One Million Embodiments"><img src="assets/publications/omniact.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Research preview for OmniAct" /><span class="media-corner" aria-hidden="true">↗</span></a>
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Preprint</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://omniact.github.io/">OmniAct: One Policy, One Million Embodiments</a></h3>
+            <p class="publication-authors">Xiang Fan*, Yuheng Wang*, Jiayuan Yan, Bohan Fang, Wisdom Oluchi Ikezogwo, Ainaz Eftekhar, Max Argus, Zhongzheng Ren, <strong>Jiafei Duan</strong>, Ranjay Krishna</p>
+            <div class="publication-links"><a href="https://arxiv.org/abs/2611.33158" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/worldio/omniact" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://omniact.github.io/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="PROVE: Predict-to-Specify and Observe-to-Verify for Human-Aligned Evaluation of Mobile Manipulation Bowen Lyu Yunan Liu Liaoyuan Fan Qinchuan Cheng Jiafei Duan Cheston Tan Shijie Li Preprint 2026">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Preprint</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://sj-li.com/projects/prove/">PROVE: Predict-to-Specify and Observe-to-Verify for Human-Aligned Evaluation of Mobile Manipulation</a></h3>
+            <p class="publication-authors">Bowen Lyu, Yunan Liu, Liaoyuan Fan, Qinchuan Cheng, <strong>Jiafei Duan</strong>, Cheston Tan, Shijie Li</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2611.33733" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://sj-li.com/projects/prove/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a><a href="https://jiafei1224.github.io/images/publications/20261125_prove.mp4" target="_blank" rel="noopener noreferrer">Video <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="true" data-search="Force2Act: A Force-Aware Visuomotor Policy for Generalizable Compliant Robot Manipulation Keerthi Vasan Murugan Fangguo Zhao Jiafei Duan Preprint 2026">
+          <a class="pub-media" href="https://magiclab-nus.github.io/Force2Act/" aria-label="View Force2Act: A Force-Aware Visuomotor Policy for Generalizable Compliant Robot Manipulation"><img src="assets/publications/force2act.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Research preview for Force2Act" /><span class="media-corner" aria-hidden="true">↗</span></a>
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Preprint</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://magiclab-nus.github.io/Force2Act/">Force2Act: A Force-Aware Visuomotor Policy for Generalizable Compliant Robot Manipulation</a></h3>
+            <p class="publication-authors">Keerthi Vasan Murugan, Fangguo Zhao, <strong>Jiafei Duan</strong></p>
+            <div class="publication-links"><a href="https://arxiv.org/abs/2611.29208" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/MAGICLAB-NUS/Force2Act" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://magiclab-nus.github.io/Force2Act/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/NUSMAGIC/Force2Act-Sim" target="_blank" rel="noopener noreferrer">Models <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/datasets/NUSMAGIC/Force2Act-Bench-Data" target="_blank" rel="noopener noreferrer">Dataset <span aria-hidden="true">↗</span></a><a href="https://jiafei1224.github.io/images/publications/20261122_force2act.mp4" target="_blank" rel="noopener noreferrer">Video <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="true" data-search="BiCAT: Bimanual Coordination Action Tokenization Xuanwei Liu Guipu Cao Zhongyi Luo Jiafei Duan Preprint 2026">
+          <a class="pub-media" href="https://magiclab-nus.github.io/BiCAT/" aria-label="View BiCAT: Bimanual Coordination Action Tokenization"><img src="assets/publications/bicat.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Research preview for BiCAT" /><span class="media-corner" aria-hidden="true">↗</span></a>
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Preprint</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://magiclab-nus.github.io/BiCAT/">BiCAT: Bimanual Coordination Action Tokenization</a></h3>
+            <p class="publication-authors">Xuanwei Liu, Guipu Cao, Zhongyi Luo, <strong>Jiafei Duan</strong></p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2611.23499" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/MAGICLAB-NUS/BiCAT" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://magiclab-nus.github.io/BiCAT/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="true" data-search="RoboMoCap: A Large-Scale Whole-Body Motion Capture Dataset with Egocentric Vision for Robot Learning Mayur Deshmukh Aaron Tung Junyi Li Nikash Bhardwaj Ademi Adeniji Vincent Liu Michael Cho Jiafei Duan Preprint 2026">
+          <a class="pub-media" href="https://bitrobot-foundation.github.io/robomocap/" aria-label="View RoboMoCap: A Large-Scale Whole-Body Motion Capture Dataset with Egocentric Vision for Robot Learning"><img src="assets/publications/robomocap.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Research preview for RoboMoCap" /><span class="media-corner" aria-hidden="true">↗</span></a>
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Preprint</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://bitrobot-foundation.github.io/robomocap/">RoboMoCap: A Large-Scale Whole-Body Motion Capture Dataset with Egocentric Vision for Robot Learning</a></h3>
+            <p class="publication-authors">Mayur Deshmukh, Aaron Tung, Junyi Li, Nikash Bhardwaj, Ademi Adeniji, Vincent Liu, Michael Cho, <strong>Jiafei Duan</strong></p>
+            <div class="publication-links"><a href="https://arxiv.org/abs/2611.10994" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://bitrobot-foundation.github.io/robomocap/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a><a href="https://jiafei1224.github.io/images/publications/20261107_robomocap.mp4" target="_blank" rel="noopener noreferrer">Video <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/datasets/BitRobot/robomocap" target="_blank" rel="noopener noreferrer">Dataset <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="true" data-search="RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild Tan Sang Nguyen*§ Yi Ru Wang*§ Shailesh Shailesh*§ Gang Yang§ Jiamo Hu§ Jianuo Jiang§ Haoquan Fang§ Zhongzheng Ren§ Zhongyi Luo§ Ian Chong§ Aaron Tung§ Santiago Pravisani§ Minghui Lin Yao Mo Ishneet Singh Benjamin Tee Harold Soh Siddhartha Srinivasa Dieter Fox David Hsu Haoming Song Maxime Ellerbach Thomas Wolf Pepijn Kooijmans§ Ruijie He§ Michael Cho§ Jiafei Duan§ Preprint 2026">
+          <a class="pub-media" href="https://robocolosseum.ai/" aria-label="View RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild"><img src="assets/publications/robocolosseum.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Research preview for RoboColosseum" /><span class="media-corner" aria-hidden="true">↗</span></a>
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Preprint</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://robocolosseum.ai/">RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild</a></h3>
+            <p class="publication-authors">Tan Sang Nguyen*§, Yi Ru Wang*§, Shailesh Shailesh*§, et al.</p><details class="authors-details"><summary>All 27 authors</summary><p>Tan Sang Nguyen*§, Yi Ru Wang*§, Shailesh Shailesh*§, Gang Yang§, Jiamo Hu§, Jianuo Jiang§, Haoquan Fang§, Zhongzheng Ren§, Zhongyi Luo§, Ian Chong§, Aaron Tung§, Santiago Pravisani§, Minghui Lin, Yao Mo, Ishneet Singh, Benjamin Tee, Harold Soh, Siddhartha Srinivasa, Dieter Fox, David Hsu, Haoming Song, Maxime Ellerbach, Thomas Wolf, Pepijn Kooijmans§, Ruijie He§, Michael Cho§, <strong>Jiafei Duan§</strong></p></details>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2611.02497" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/RoboColosseum/" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://robocolosseum.ai/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/RoboColosseum" target="_blank" rel="noopener noreferrer">Models &amp; data <span aria-hidden="true">↗</span></a><a href="https://jiafei1224.github.io/images/publications/20261102_robocolosseum.mp4" target="_blank" rel="noopener noreferrer">Video <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="VLALagBench: Understanding When and Why VLA Inference Latency Matters Qi Wen Borui Xu Hussein Amro Hongshi Tan Hanmin Lin Chaoyi Ruan Shanghao Liu Gang Yang Yuejiang Liu Jiafei Duan Bingsheng He Jason Clemons Christos Kozyrakis Wenqi Jiang Preprint 2026">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Preprint</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://arxiv.org/pdf/2611.03103">VLALagBench: Understanding When and Why VLA Inference Latency Matters</a></h3>
+            <p class="publication-authors">Qi Wen, Borui Xu, Hussein Amro, et al.</p><details class="authors-details"><summary>All 14 authors</summary><p>Qi Wen, Borui Xu, Hussein Amro, Hongshi Tan, Hanmin Lin, Chaoyi Ruan, Shanghao Liu, Gang Yang, Yuejiang Liu, <strong>Jiafei Duan</strong>, Bingsheng He, Jason Clemons, Christos Kozyrakis, Wenqi Jiang</p></details>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2611.03103" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="MolmoSpaces-CommonSense: Evaluating Commonsense in Robotic Manipulation Policies Arjun Guru Max Argus Jae Sung Park Jiafei Duan Ali Farhadi Ranjay Krishna Preprint 2026">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Preprint</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://github.com/allenai/molmospaces/blob/commonsense-paper/projects/commonsense/molmospaces_commonsense.pdf">MolmoSpaces-CommonSense: Evaluating Commonsense in Robotic Manipulation Policies</a></h3>
+            <p class="publication-authors">Arjun Guru, Max Argus, Jae Sung Park, <strong>Jiafei Duan</strong>, Ali Farhadi, Ranjay Krishna</p>
+            <div class="publication-links"><a href="https://github.com/allenai/molmospaces/blob/commonsense-paper/projects/commonsense/molmospaces_commonsense.pdf" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/allenai/molmospaces" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="Reflex: Visually Grounded Reactive Humanoid Control Taoyang Jia* Weikai Huang* Linxin Song* Jared Darlington Jieyu Zhao Yue Wang Jiafei Duan Zhongzheng Ren Ranjay Krishna Preprint 2026">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Preprint</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://toberj.github.io/reflex/">Reflex: Visually Grounded Reactive Humanoid Control</a></h3>
+            <p class="publication-authors">Taoyang Jia*, Weikai Huang*, Linxin Song*, Jared Darlington, Jieyu Zhao, Yue Wang, <strong>Jiafei Duan</strong>, Zhongzheng Ren, Ranjay Krishna</p>
+            <div class="publication-links"><a href="https://toberj.github.io/reflex/static/paper/reflex.pdf" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://toberj.github.io/reflex/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="Grounded Action Model: 3D Grounding as a Foundation for Robotics Gehao Zhang Weikai Huang Shailesh Shailesh Yiyan Peng Jiafei Duan† Ranjay Krishna† Preprint 2026">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Preprint</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://grounded-action-model.github.io/">Grounded Action Model: 3D Grounding as a Foundation for Robotics</a></h3>
+            <p class="publication-authors">Gehao Zhang, Weikai Huang, Shailesh Shailesh, Yiyan Peng, <strong>Jiafei Duan†</strong>, Ranjay Krishna†</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2609.23863" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/GehaoZhang6/Grounded-Action-Model" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://grounded-action-model.github.io/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="true" data-search="Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models Jianman Lin* Shailesh Shailesh* Zhongyi Luo Jiafei Duan Preprint 2026">
+          <a class="pub-media" href="https://magiclab-nus.github.io/LIT/" aria-label="View Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models"><img src="assets/publications/lit.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Research preview for Breaking the Vision-Action Shortcut" /><span class="media-corner" aria-hidden="true">↗</span></a>
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Preprint</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://magiclab-nus.github.io/LIT/">Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models</a></h3>
+            <p class="publication-authors">Jianman Lin*, Shailesh Shailesh*, Zhongyi Luo, <strong>Jiafei Duan</strong></p>
+            <div class="publication-links"><a href="https://magiclab-nus.github.io/LIT/static/paper/LIT.pdf" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/MAGICLAB-NUS/LIT" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://magiclab-nus.github.io/LIT/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="MolmoMotion: Forecasting Point Trajectories in 3D with Language Instruction Jianing Zhang* Chenhao Zheng* Yajun Yang Max Argus Rustin Soraki Winson Han Taira Anderson Chun-Liang Li Shuo Liu Jiafei Duan Zhongzheng Ren Jieyu Zhang Ranjay Krishna NeurIPS 2026">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">NeurIPS</span><span class="pub-year">2026</span><span class="pub-distinction">Spotlight</span></div>
+            <h3><a href="https://molmomotion.github.io/">MolmoMotion: Forecasting Point Trajectories in 3D with Language Instruction</a></h3>
+            <p class="publication-authors">Jianing Zhang*, Chenhao Zheng*, Yajun Yang, et al.</p><details class="authors-details"><summary>All 13 authors</summary><p>Jianing Zhang*, Chenhao Zheng*, Yajun Yang, Max Argus, Rustin Soraki, Winson Han, Taira Anderson, Chun-Liang Li, Shuo Liu, <strong>Jiafei Duan</strong>, Zhongzheng Ren, Jieyu Zhang, Ranjay Krishna</p></details>
+            <div class="publication-links"><a href="https://arxiv.org/abs/2606.18558" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/allenai/molmo-motion" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://molmomotion.github.io/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/datasets/allenai/molmo-motion-1m" target="_blank" rel="noopener noreferrer">Dataset <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/collections/allenai/molmomotion" target="_blank" rel="noopener noreferrer">Models <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models Zijun Lin Jiafei Duan Haoquan Fang Dieter Fox‡ Ranjay Krishna‡ Cheston Tan Bihan Wen IROS 2026">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">IROS</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://jimntu.github.io/FailSafe/">FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models</a></h3>
+            <p class="publication-authors">Zijun Lin, <strong>Jiafei Duan</strong>, Haoquan Fang, Dieter Fox‡, Ranjay Krishna‡, Cheston Tan, Bihan Wen</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2510.01642" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/Jimntu/FailSafe_code" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://jimntu.github.io/FailSafe/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="WildDet3D: Scaling Promptable 3D Detection in the Wild Weikai Huang* Jieyu Zhang* Sijun Li Taoyang Jia Jiafei Duan Yunqian Cheng Jaemin Cho Matthew Wallingford Rustin Soraki Chris Dongjoo Kim Shuo Liu Donovan Clay Taira Anderson Winson Han Ali Farhadi Bharath Hariharan Zhongzheng Ren‡ Ranjay Krishna‡ Preprint 2026">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Preprint</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://allenai.org/papers/wilddet3d">WildDet3D: Scaling Promptable 3D Detection in the Wild</a></h3>
+            <p class="publication-authors">Weikai Huang*, Jieyu Zhang*, Sijun Li, et al.</p><details class="authors-details"><summary>All 18 authors</summary><p>Weikai Huang*, Jieyu Zhang*, Sijun Li, Taoyang Jia, <strong>Jiafei Duan</strong>, Yunqian Cheng, Jaemin Cho, Matthew Wallingford, Rustin Soraki, Chris Dongjoo Kim, Shuo Liu, Donovan Clay, Taira Anderson, Winson Han, Ali Farhadi, Bharath Hariharan, Zhongzheng Ren‡, Ranjay Krishna‡</p></details>
+            <div class="publication-links"><a href="https://allenai.org/papers/wilddet3d" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/allenai/WildDet3D" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://allenai.org/blog/wilddet3d" target="_blank" rel="noopener noreferrer">Blog <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/spaces/allenai/WildDet3D" target="_blank" rel="noopener noreferrer">Models <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/datasets/allenai/WildDet3D-Data" target="_blank" rel="noopener noreferrer">Dataset <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="true" data-search="MolmoAct2: Action Reasoning Models for Real-World Deployment Haoquan Fang* Jiafei Duan* Donovan Clay§ Sam Wang§ Shuo Liu§ Weikai Huang§ Xiang Fan§ Wei-Chuan Tsai§ Shirui Chen§ Yi Ru Wang§ Shanli Xing§ Jaemin Cho Jae Sung Park Ainaz Eftekhar Peter Sushko Karen Farley Angad Wadhwa Cole Harrison Winson Han Ying-Chun Lee Eli VanderBilt Rose Hendrix Suveen Ellawela Lucas Ngoo Joyce Chai Zhongzheng Ren Ali Farhadi Dieter Fox Ranjay Krishna CoRL 2026 TAG @ CoRL 2026 Best Paper Award">
+          <a class="pub-media" href="https://arxiv.org/pdf/2605.02881" aria-label="View MolmoAct2: Action Reasoning Models for Real-World Deployment"><img src="assets/publications/molmoact2.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Research preview for MolmoAct2" /><span class="media-corner" aria-hidden="true">↗</span></a>
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">CoRL</span><span class="pub-year">2026</span><span class="pub-distinction">Spotlight</span></div>
+            <h3><a href="https://arxiv.org/pdf/2605.02881">MolmoAct2: Action Reasoning Models for Real-World Deployment</a></h3>
+            <p class="publication-authors">Haoquan Fang*, Jiafei Duan*, Donovan Clay§, et al.</p><details class="authors-details"><summary>All 29 authors</summary><p>Haoquan Fang*, <strong>Jiafei Duan*</strong>, Donovan Clay§, Sam Wang§, Shuo Liu§, Weikai Huang§, Xiang Fan§, Wei-Chuan Tsai§, Shirui Chen§, Yi Ru Wang§, Shanli Xing§, Jaemin Cho, Jae Sung Park, Ainaz Eftekhar, Peter Sushko, Karen Farley, Angad Wadhwa, Cole Harrison, Winson Han, Ying-Chun Lee, Eli VanderBilt, Rose Hendrix, Suveen Ellawela, Lucas Ngoo, Joyce Chai, Zhongzheng Ren, Ali Farhadi, Dieter Fox, Ranjay Krishna</p></details><p class="pub-awards">TAG @ CoRL 2026 Best Paper Award</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2605.02881" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/allenai/molmoact2" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://allenai.org/blog/molmoact2" target="_blank" rel="noopener noreferrer">Blog <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="MolmoSpaces: A Large-Scale Open Ecosystem for Robot Navigation and Manipulation Yejin Kim Wilbert Pumacay Omar Rayyan Max Argus Winson Han Eli VanderBilt Jordi Salvador Abhay Deshpande Rose Hendrix Snehal Jauhri Shuo Liu Nur Muhammad Mahi Shafiullah Maya Guru Ainaz Eftekhar Karen Farley Donovan Clay Jiafei Duan Arjun Guru Piper Wolters Alvaro Herrasti Ying-Chun Lee Georgia Chalvatzaki Yuchen Cui Ali Farhadi Dieter Fox Ranjay Krishna RSS 2026">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">RSS</span><span class="pub-year">2026</span><span class="pub-distinction">Oral</span></div>
+            <h3><a href="https://allenai.org/papers/molmospaces">MolmoSpaces: A Large-Scale Open Ecosystem for Robot Navigation and Manipulation</a></h3>
+            <p class="publication-authors">Yejin Kim, Wilbert Pumacay, Omar Rayyan, et al.</p><details class="authors-details"><summary>All 26 authors</summary><p>Yejin Kim, Wilbert Pumacay, Omar Rayyan, Max Argus, Winson Han, Eli VanderBilt, Jordi Salvador, Abhay Deshpande, Rose Hendrix, Snehal Jauhri, Shuo Liu, Nur Muhammad Mahi Shafiullah, Maya Guru, Ainaz Eftekhar, Karen Farley, Donovan Clay, <strong>Jiafei Duan</strong>, Arjun Guru, Piper Wolters, Alvaro Herrasti, Ying-Chun Lee, Georgia Chalvatzaki, Yuchen Cui, Ali Farhadi, Dieter Fox, Ranjay Krishna</p></details>
+            <div class="publication-links"><a href="https://allenai.org/papers/molmospaces" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/allenai/molmospaces" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://allenai.org/blog/molmospaces" target="_blank" rel="noopener noreferrer">Blog <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="MolmoB0T: Large-Scale Simulation Enables Zero-Shot Manipulation Abhay Deshpande Maya Guru Rose Hendrix Snehal Jauhri Ainaz Eftekhar Rohun Tripathi Max Argus Jordi Salvador Haoquan Fang Matthew Wallingford Wilbert Pumacay Yejin Kim Quinn Pfeifer Ying-Chun Lee Piper Wolters Omar Rayyan Mingtong Zhang Jiafei Duan Karen Farley Winson Han Eli Vanderbilt Dieter Fox Ali Farhadi Georgia Chalvatzaki Dhruv Shah Ranjay Krishna CoRL 2026 ICRA 2026 Beyond Teleoperation Workshop Best Paper Award ICRA 2026 VLA Pipeline Workshop Best Paper Award ICRA 2026 SDRL Workshop Best Paper Award">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">CoRL</span><span class="pub-year">2026</span><span class="pub-distinction">Oral</span></div>
+            <h3><a href="https://allenai.org/papers/molmobot">MolmoB0T: Large-Scale Simulation Enables Zero-Shot Manipulation</a></h3>
+            <p class="publication-authors">Abhay Deshpande, Maya Guru, Rose Hendrix, et al.</p><details class="authors-details"><summary>All 26 authors</summary><p>Abhay Deshpande, Maya Guru, Rose Hendrix, Snehal Jauhri, Ainaz Eftekhar, Rohun Tripathi, Max Argus, Jordi Salvador, Haoquan Fang, Matthew Wallingford, Wilbert Pumacay, Yejin Kim, Quinn Pfeifer, Ying-Chun Lee, Piper Wolters, Omar Rayyan, Mingtong Zhang, <strong>Jiafei Duan</strong>, Karen Farley, Winson Han, Eli Vanderbilt, Dieter Fox, Ali Farhadi, Georgia Chalvatzaki, Dhruv Shah, Ranjay Krishna</p></details><p class="pub-awards">ICRA 2026 Beyond Teleoperation Workshop Best Paper Award · ICRA 2026 VLA Pipeline Workshop Best Paper Award · ICRA 2026 SDRL Workshop Best Paper Award</p>
+            <div class="publication-links"><a href="https://allenai.org/papers/molmobot" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/allenai/molmospaces" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://allenai.org/blog/molmobot-robot-manipulation" target="_blank" rel="noopener noreferrer">Blog <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="TOPReward: Token Probabilities as Hidden Zero-Shot Rewards for Robotics Shirui Chen Cole Harrison Ying-Chun Lee Angela Jin Yang Jason Ren Lillian J. Ratliff Jiafei Duan‡ Dieter Fox‡ Ranjay Krishna‡ CoRL 2026">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">CoRL</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://topreward.github.io/webpage/">TOPReward: Token Probabilities as Hidden Zero-Shot Rewards for Robotics</a></h3>
+            <p class="publication-authors">Shirui Chen, Cole Harrison, Ying-Chun Lee, Angela Jin Yang, Jason Ren, Lillian J. Ratliff, <strong>Jiafei Duan‡</strong>, Dieter Fox‡, Ranjay Krishna‡</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2602.19313" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/TOPReward/TOPReward" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://topreward.github.io/webpage/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="VLS: Steering Pretrained Robot Policies via Vision-Language Models Shuo Liu Ishneet Sukhvinder Singh Yiqing Xu Jiafei Duan‡ Ranjay Krishna‡ CoRL 2026 CVPR 2026 3D-LLM/VLA Workshop Best Paper Runner-Up Foundation Models Meet Embodied Agents @ CVPR 2026 Outstanding Paper Award">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">CoRL</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://vision-language-steering.github.io/webpage/">VLS: Steering Pretrained Robot Policies via Vision-Language Models</a></h3>
+            <p class="publication-authors">Shuo Liu, Ishneet Sukhvinder Singh, Yiqing Xu, <strong>Jiafei Duan‡</strong>, Ranjay Krishna‡</p><p class="pub-awards">CVPR 2026 3D-LLM/VLA Workshop Best Paper Runner-Up · Foundation Models Meet Embodied Agents @ CVPR 2026 Outstanding Paper Award</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2602.03973" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/Vision-Language-Steering/code" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://vision-language-steering.github.io/webpage/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="Recurrent-Depth VLA: Implicit Test-Time Compute Scaling of Vision-Language-Action Models via Latent Iterative Reasoning Yalcin Tur Jalal Naghiyev Haoquan Fang Wei-Chuan Tsai Jiafei Duan‡ Dieter Fox‡ Ranjay Krishna‡ Preprint 2026">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Preprint</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://rd-vla.github.io/">Recurrent-Depth VLA: Implicit Test-Time Compute Scaling of Vision-Language-Action Models via Latent Iterative Reasoning</a></h3>
+            <p class="publication-authors">Yalcin Tur, Jalal Naghiyev, Haoquan Fang, Wei-Chuan Tsai, <strong>Jiafei Duan‡</strong>, Dieter Fox‡, Ranjay Krishna‡</p>
+            <div class="publication-links"><a href="https://arxiv.org/abs/2602.07845" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/rd-vla/rd-vla" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://rd-vla.github.io/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="RoboMD: Uncovering Robot Vulnerabilities through Semantic Potential Fields Som Sagar Jiafei Duan Sreevishakh Vasudevan Yifan Zhou Heni Ben Amor Dieter Fox Ransalu Senanayake ICLR 2026">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">ICLR</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://somsagar07.github.io/RoboMD/">RoboMD: Uncovering Robot Vulnerabilities through Semantic Potential Fields</a></h3>
+            <p class="publication-authors">Som Sagar, <strong>Jiafei Duan</strong>, Sreevishakh Vasudevan, Yifan Zhou, Heni Ben Amor, Dieter Fox, Ransalu Senanayake</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2412.02818" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/somsagar07/RoboMD" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://somsagar07.github.io/RoboMD/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="RoboEval: Where Robotic Manipulation Meets Structured and Scalable Evaluation Yi Ru Wang Carter Ung Grant Tannert Jiafei Duan Josephine Li Amy Le Rishabh Oswal Markus Grotz Wilbert Pumacay Yuquan Deng Ranjay Krishna Dieter Fox Siddhartha Srinivasa ICRA 2026">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">ICRA</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://robo-eval.github.io/">RoboEval: Where Robotic Manipulation Meets Structured and Scalable Evaluation</a></h3>
+            <p class="publication-authors">Yi Ru Wang, Carter Ung, Grant Tannert, et al.</p><details class="authors-details"><summary>All 13 authors</summary><p>Yi Ru Wang, Carter Ung, Grant Tannert, <strong>Jiafei Duan</strong>, Josephine Li, Amy Le, Rishabh Oswal, Markus Grotz, Wilbert Pumacay, Yuquan Deng, Ranjay Krishna, Dieter Fox, Siddhartha Srinivasa</p></details>
+            <div class="publication-links"><a href="https://robo-eval.github.io/media/RoboEval.pdf" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/Robo-Eval/RoboEval" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://robo-eval.github.io/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="RoboCade: Gamifying Robot Data Collection Suvir Mirchandani* Mia Tang* Jiafei Duan Jubayer Ibn Hamid Michael Cho Dorsa Sadigh ICRA 2026">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">ICRA</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://robocade.github.io/">RoboCade: Gamifying Robot Data Collection</a></h3>
+            <p class="publication-authors">Suvir Mirchandani*, Mia Tang*, <strong>Jiafei Duan</strong>, Jubayer Ibn Hamid, Michael Cho, Dorsa Sadigh</p>
+            <div class="publication-links"><a href="https://robocade.github.io/static/pdfs/robocade.pdf" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://robocade.github.io/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="The One RING: A Robotic Indoor Navigation Generalist Ainaz Eftekhar Rose Hendrix Luca Weihs Jiafei Duan Ege Caglar Jordi Salvador Alvaro Herrasti Winson Han Eli VanderBilt Aniruddha Kembhavi Ali Farhadi Ranjay Krishna Kiana Ehsani Kuo-Hao Zeng ICRA 2026">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">ICRA</span><span class="pub-year">2026</span><span class="pub-distinction">Oral</span></div>
+            <h3><a href="https://one-ring-policy.allen.ai/">The One RING: A Robotic Indoor Navigation Generalist</a></h3>
+            <p class="publication-authors">Ainaz Eftekhar, Rose Hendrix, Luca Weihs, et al.</p><details class="authors-details"><summary>All 14 authors</summary><p>Ainaz Eftekhar, Rose Hendrix, Luca Weihs, <strong>Jiafei Duan</strong>, Ege Caglar, Jordi Salvador, Alvaro Herrasti, Winson Han, Eli VanderBilt, Aniruddha Kembhavi, Ali Farhadi, Ranjay Krishna, Kiana Ehsani, Kuo-Hao Zeng</p></details>
+            <div class="publication-links"><a href="https://one-ring-policy.allen.ai/" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://one-ring-policy.allen.ai/" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://one-ring-policy.allen.ai/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2026" data-selected="false" data-search="MolmoAct: Action Reasoning Models that Reason in Space Jason Lee*§ Jiafei Duan*§ Haoquan Fang*§ Yuquan Deng§ Shuo Liu§ Boyang Li Bohan Fang Jieyu Zhang Yi Ru Wang§ Sangho Lee Winson Han Wilbert Pumacay Angelica Wu Rose Hendrix Karen Farley Eli VanderBilt Ali Farhadi Dieter Fox§‡ Ranjay Krishna§‡ ICRA 2026 Rational Robots @ CoRL 2025 Best Paper Award Runner-up Data @ CoRL 2025 Best Paper Award Nominee">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">ICRA</span><span class="pub-year">2026</span></div>
+            <h3><a href="https://arxiv.org/pdf/2508.07917">MolmoAct: Action Reasoning Models that Reason in Space</a></h3>
+            <p class="publication-authors">Jason Lee*§, Jiafei Duan*§, Haoquan Fang*§, et al.</p><details class="authors-details"><summary>All 19 authors</summary><p>Jason Lee*§, <strong>Jiafei Duan*§</strong>, Haoquan Fang*§, Yuquan Deng§, Shuo Liu§, Boyang Li, Bohan Fang, Jieyu Zhang, Yi Ru Wang§, Sangho Lee, Winson Han, Wilbert Pumacay, Angelica Wu, Rose Hendrix, Karen Farley, Eli VanderBilt, Ali Farhadi, Dieter Fox§‡, Ranjay Krishna§‡</p></details><p class="pub-awards">Rational Robots @ CoRL 2025 Best Paper Award Runner-up · Data @ CoRL 2025 Best Paper Award Nominee</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2508.07917" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/allenai/MolmoAct" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://allenai.org/blog/molmoact" target="_blank" rel="noopener noreferrer">Blog <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/collections/allenai/molmoact-689697591a3936fba38174d7" target="_blank" rel="noopener noreferrer">Models <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/datasets/allenai/MolmoAct-Pretraining-Mixture" target="_blank" rel="noopener noreferrer">Dataset <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2025" data-selected="false" data-search="SAT: Spatial Aptitude Training for Multimodal Language Models Arijit Ray Jiafei Duan Reuben Tan Dina Bashkirova Ross Hendrix Kiana Ehsani Aniruddha Kembhavi Bryan A. Plummer Ranjay Krishna‡ Kuo-Hao Zeng‡ Kate Saenko‡ COLM 2025">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">COLM</span><span class="pub-year">2025</span></div>
+            <h3><a href="https://arijitray1993.github.io/SAT/">SAT: Spatial Aptitude Training for Multimodal Language Models</a></h3>
+            <p class="publication-authors">Arijit Ray, <strong>Jiafei Duan</strong>, Reuben Tan, Dina Bashkirova, Ross Hendrix, Kiana Ehsani, Aniruddha Kembhavi, Bryan A. Plummer, Ranjay Krishna‡, Kuo-Hao Zeng‡, Kate Saenko‡</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2412.07755" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://arijitray1993.github.io/SAT/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/datasets/array/SAT" target="_blank" rel="noopener noreferrer">Dataset <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2025" data-selected="false" data-search="GraspMolmo: Generalizable Task-Oriented Grasping via Large-Scale Synthetic Data Generation Abhay Deshpande Yuquan Deng Arijit Ray Jordi Salvador Winson Han Jiafei Duan Kuo-Hao Zeng Yuke Zhu Ranjay Krishna Rose Hendrix CoRL 2025">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">CoRL</span><span class="pub-year">2025</span></div>
+            <h3><a href="https://abhaybd.github.io/GraspMolmo/">GraspMolmo: Generalizable Task-Oriented Grasping via Large-Scale Synthetic Data Generation</a></h3>
+            <p class="publication-authors">Abhay Deshpande, Yuquan Deng, Arijit Ray, Jordi Salvador, Winson Han, <strong>Jiafei Duan</strong>, Kuo-Hao Zeng, Yuke Zhu, Ranjay Krishna, Rose Hendrix</p>
+            <div class="publication-links"><a href="https://arxiv.org/abs/2505.13441" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/abhaybd/GraspMolmo" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://abhaybd.github.io/GraspMolmo/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a><a href="https://github.com/abhaybd/GraspMolmo/blob/main/DATA.md" target="_blank" rel="noopener noreferrer">Dataset <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2025" data-selected="false" data-search="PointArena: Probing Multimodal Grounding Through Language-Guided Pointing Long Cheng* Jiafei Duan* Yi Ru Wang† Ranjay Krishna‡ Dieter Fox‡ Preprint 2025">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Preprint</span><span class="pub-year">2025</span></div>
+            <h3><a href="https://pointarena.github.io/">PointArena: Probing Multimodal Grounding Through Language-Guided Pointing</a></h3>
+            <p class="publication-authors">Long Cheng*, <strong>Jiafei Duan*</strong>, Yi Ru Wang†, Ranjay Krishna‡, Dieter Fox‡</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2505.09990" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/pointarena/pointarena" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://pointarena.github.io/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/datasets/PointArena/pointarena-data" target="_blank" rel="noopener noreferrer">Dataset <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2025" data-selected="true" data-search="SAM2Act: Integrating Visual Foundation Model with A Memory Architecture for Robotic Manipulation Haoquan Fang Markus Grotz Wilbert Pumacay Yi Ru Wang Dieter Fox‡ Ranjay Krishna‡ Jiafei Duan‡ ICML 2025 RemembeRL @ CoRL 2025 Best Paper Award">
+          <a class="pub-media" href="https://sam2act.github.io/" aria-label="View SAM2Act: Integrating Visual Foundation Model with A Memory Architecture for Robotic Manipulation"><img src="assets/publications/sam2act.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Research preview for SAM2Act" /><span class="media-corner" aria-hidden="true">↗</span></a>
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">ICML</span><span class="pub-year">2025</span></div>
+            <h3><a href="https://sam2act.github.io/">SAM2Act: Integrating Visual Foundation Model with A Memory Architecture for Robotic Manipulation</a></h3>
+            <p class="publication-authors">Haoquan Fang, Markus Grotz, Wilbert Pumacay, Yi Ru Wang, Dieter Fox‡, Ranjay Krishna‡, <strong>Jiafei Duan‡</strong></p><p class="pub-awards">RemembeRL @ CoRL 2025 Best Paper Award</p>
+            <div class="publication-links"><a href="https://arxiv.org/abs/2501.18564" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/sam2act/sam2act" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://sam2act.github.io/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2025" data-selected="false" data-search="AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation Jiafei Duan Wilbert Pumacay Nishanth Kumar Yi Ru Wang Shulin Tian Wentao Yuan Ranjay Krishna Dieter Fox Ajay Mandlekar‡ Yijie Guo‡ ICLR 2025">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">ICLR</span><span class="pub-year">2025</span></div>
+            <h3><a href="https://aha-vlm.github.io/">AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation</a></h3>
+            <p class="publication-authors"><strong>Jiafei Duan</strong>, Wilbert Pumacay, Nishanth Kumar, Yi Ru Wang, Shulin Tian, Wentao Yuan, Ranjay Krishna, Dieter Fox, Ajay Mandlekar‡, Yijie Guo‡</p>
+            <div class="publication-links"><a href="https://aha-vlm.github.io/Aha_paper.pdf" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/NVlabs/AHA/tree/main" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://aha-vlm.github.io/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2024" data-selected="false" data-search="Manipulate-Anything: Automating Real-World Robots using Vision-Language Models Jiafei Duan* Wentao Yuan* Wilbert Pumacay Yi Ru Wang Kiana Ehsani Dieter Fox Ranjay Krishna CoRL 2024">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">CoRL</span><span class="pub-year">2024</span></div>
+            <h3><a href="https://robot-ma.github.io/">Manipulate-Anything: Automating Real-World Robots using Vision-Language Models</a></h3>
+            <p class="publication-authors"><strong>Jiafei Duan*</strong>, Wentao Yuan*, Wilbert Pumacay, Yi Ru Wang, Kiana Ehsani, Dieter Fox, Ranjay Krishna</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2406.18915" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/Robot-MA/manipulate-anything" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://robot-ma.github.io/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2024" data-selected="false" data-search="RoboPoint: A Vision-Language Model for Spatial Affordance Prediction for Robotics Wentao Yuan Jiafei Duan Valts Blukis Wilbert Pumacay Ranjay Krishna Adithyavairavan Murali Arsalan Mousavian Dieter Fox CoRL 2024">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">CoRL</span><span class="pub-year">2024</span></div>
+            <h3><a href="https://robo-point.github.io/">RoboPoint: A Vision-Language Model for Spatial Affordance Prediction for Robotics</a></h3>
+            <p class="publication-authors">Wentao Yuan, <strong>Jiafei Duan</strong>, Valts Blukis, Wilbert Pumacay, Ranjay Krishna, Adithyavairavan Murali, Arsalan Mousavian, Dieter Fox</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2406.10721" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/wentaoyuan/RoboPoint" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://robo-point.github.io/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2024" data-selected="false" data-search="EVE: Enabling Anyone to Train Robots Using Augmented Reality Jun Wang Chun-Cheng Chang* Jiafei Duan* Dieter Fox Ranjay Krishna UIST 2024">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">UIST</span><span class="pub-year">2024</span></div>
+            <h3><a href="https://junwang0510.github.io/EVE/">EVE: Enabling Anyone to Train Robots Using Augmented Reality</a></h3>
+            <p class="publication-authors">Jun Wang, Chun-Cheng Chang*, <strong>Jiafei Duan*</strong>, Dieter Fox, Ranjay Krishna</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2404.06089.pdf" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://junwang0510.github.io/EVE/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2024" data-selected="false" data-search="Octopi: Object Property Reasoning with Large Tactile-Language Models Samson Yu Kelvin Lin Anxing Xiao Jiafei Duan Harold Soh RSS 2024">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">RSS</span><span class="pub-year">2024</span><span class="pub-distinction">Oral</span></div>
+            <h3><a href="https://octopi-tactile-lvlm.github.io/">Octopi: Object Property Reasoning with Large Tactile-Language Models</a></h3>
+            <p class="publication-authors">Samson Yu, Kelvin Lin, Anxing Xiao, <strong>Jiafei Duan</strong>, Harold Soh</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2405.02794" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/clear-nus/octopi" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://octopi-tactile-lvlm.github.io/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2024" data-selected="false" data-search="THE COLOSSEUM: A Benchmark for Evaluating Generalization for Robotic Manipulation Wilbert Pumacay* Ishika Singh* Jiafei Duan* Ranjay Krishna Jesse Thomason Dieter Fox RSS 2024">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">RSS</span><span class="pub-year">2024</span><span class="pub-distinction">Oral</span></div>
+            <h3><a href="https://robot-colosseum.github.io/">THE COLOSSEUM: A Benchmark for Evaluating Generalization for Robotic Manipulation</a></h3>
+            <p class="publication-authors">Wilbert Pumacay*, Ishika Singh*, <strong>Jiafei Duan*</strong>, Ranjay Krishna, Jesse Thomason, Dieter Fox</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2402.08191.pdf" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://robot-colosseum.readthedocs.io/en/latest/overview.html" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://robot-colosseum.github.io/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2024" data-selected="false" data-search="Selective Visual Representations Improve Convergence and Generalization for Embodied AI Ainaz Eftekhar* Kuo-Hao Zeng* Jiafei Duan Ali Farhadi Ani Kembhavi Ranjay Krishna ICLR 2024">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">ICLR</span><span class="pub-year">2024</span><span class="pub-distinction">Spotlight</span></div>
+            <h3><a href="https://embodied-codebook.github.io/">Selective Visual Representations Improve Convergence and Generalization for Embodied AI</a></h3>
+            <p class="publication-authors">Ainaz Eftekhar*, Kuo-Hao Zeng*, <strong>Jiafei Duan</strong>, Ali Farhadi, Ani Kembhavi, Ranjay Krishna</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2311.04193.pdf" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/allenai/procthor-rl" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://embodied-codebook.github.io/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2023" data-selected="false" data-search="NEWTON: Are Large Language Models Capable of Physical Reasoning? Yi Ru Wang Jiafei Duan Dieter Fox Siddhartha Srinivasa EMNLP 2023">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">EMNLP</span><span class="pub-year">2023</span></div>
+            <h3><a href="https://newtonreasoning.github.io/">NEWTON: Are Large Language Models Capable of Physical Reasoning?</a></h3>
+            <p class="publication-authors">Yi Ru Wang, <strong>Jiafei Duan</strong>, Dieter Fox, Siddhartha Srinivasa</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2310.07018.pdf" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/NewtonReasoning/Newton" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://newtonreasoning.github.io/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/datasets/NEWTONReasoning/NEWTON/" target="_blank" rel="noopener noreferrer">Dataset <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2023" data-selected="false" data-search="AR2-D2: Training a Robot Without a Robot Jiafei Duan Yi Ru Wang Mohit Shridhar Dieter Fox Ranjay Krishna CoRL 2023">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">CoRL</span><span class="pub-year">2023</span></div>
+            <h3><a href="http://ar2d2.site/">AR2-D2: Training a Robot Without a Robot</a></h3>
+            <p class="publication-authors"><strong>Jiafei Duan</strong>, Yi Ru Wang, Mohit Shridhar, Dieter Fox, Ranjay Krishna</p>
+            <div class="publication-links"><a href="https://arxiv.org/abs/2306.13818" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/jiafei1224/AR2-D2" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="http://ar2d2.site/" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2023" data-selected="false" data-search="A Benchmark for Modeling Violation-of-Expectation in Physical Reasoning Across Event Categories Arijit Dasgupta Jiafei Duan Marcelo Ang Yi Lin Su-Hua Wang Renée Baillargeon Cheston Tan CogSci 2023">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">CogSci</span><span class="pub-year">2023</span></div>
+            <h3><a href="https://arxiv.org/abs/2111.08826">A Benchmark for Modeling Violation-of-Expectation in Physical Reasoning Across Event Categories</a></h3>
+            <p class="publication-authors">Arijit Dasgupta, <strong>Jiafei Duan</strong>, Marcelo Ang, Yi Lin, Su-Hua Wang, Renée Baillargeon, Cheston Tan</p>
+            <div class="publication-links"><a href="https://arxiv.org/abs/2111.08826" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/arijitnoobstar/voe_physical_reasoning" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://github.com/jiafei1224/AVoE" target="_blank" rel="noopener noreferrer">Dataset <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2023" data-selected="false" data-search="Good Time to Ask: A Learning Framework for Asking for Help in Embodied Visual Navigation Jenny Zhang Samson Yu Jiafei Duan Cheston Tan Ubiquitous Robots 2023">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Ubiquitous Robots</span><span class="pub-year">2023</span></div>
+            <h3><a href="https://arxiv.org/abs/2206.10606">Good Time to Ask: A Learning Framework for Asking for Help in Embodied Visual Navigation</a></h3>
+            <p class="publication-authors">Jenny Zhang, Samson Yu, <strong>Jiafei Duan</strong>, Cheston Tan</p>
+            <div class="publication-links"><a href="https://arxiv.org/abs/2206.10606" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/jennyzzt/good_time_to_ask" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2022" data-selected="false" data-search="PIP: Physical Interaction Prediction via Mental Simulation with Span Selection Jiafei Duan* Samson Yu* Soujanya Poria Bihan Wen Cheston Tan ECCV 2022">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">ECCV</span><span class="pub-year">2022</span></div>
+            <h3><a href="https://sites.google.com/view/piphysics/home">PIP: Physical Interaction Prediction via Mental Simulation with Span Selection</a></h3>
+            <p class="publication-authors"><strong>Jiafei Duan*</strong>, Samson Yu*, Soujanya Poria, Bihan Wen, Cheston Tan</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2109.04683.pdf" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/SamsonYuBaiJian/pip" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://sites.google.com/view/piphysics/home" target="_blank" rel="noopener noreferrer">Project <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2022" data-selected="false" data-search="A Survey on Machine Learning Approaches for Modelling Intuitive Physics Jiafei Duan* Arijit Dasgupta* Jason Fischer Cheston Tan IJCAI 2022">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">IJCAI</span><span class="pub-year">2022</span><span class="pub-distinction">Oral</span></div>
+            <h3><a href="https://arxiv.org/pdf/2202.06481.pdf">A Survey on Machine Learning Approaches for Modelling Intuitive Physics</a></h3>
+            <p class="publication-authors"><strong>Jiafei Duan*</strong>, Arijit Dasgupta*, Jason Fischer, Cheston Tan</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2202.06481.pdf" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/jiafei1224/awesome-intuitive-physics-ai" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://ijcai-22.org/video/?vid=38985430" target="_blank" rel="noopener noreferrer">Video <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2022" data-selected="false" data-search="A Survey of Embodied AI: From Simulators to Research Tasks Jiafei Duan Samson Yu Hui Li Tan Hongyuan Zhu Cheston Tan IEEE TETCI 2022">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">IEEE TETCI</span><span class="pub-year">2022</span></div>
+            <h3><a href="https://ieeexplore.ieee.org/document/9687596">A Survey of Embodied AI: From Simulators to Research Tasks</a></h3>
+            <p class="publication-authors"><strong>Jiafei Duan</strong>, Samson Yu, Hui Li Tan, Hongyuan Zhu, Cheston Tan</p>
+            <div class="publication-links"><a href="https://ieeexplore.ieee.org/document/9687596" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2022" data-selected="false" data-search="BOSS: A Benchmark for Human Belief Prediction in Object-context Scenarios Jiafei Duan Samson Yu Nicholas Tan Li Yi Cheston Tan Preprint 2022">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">Preprint</span><span class="pub-year">2022</span></div>
+            <h3><a href="https://arxiv.org/abs/2206.10665">BOSS: A Benchmark for Human Belief Prediction in Object-context Scenarios</a></h3>
+            <p class="publication-authors"><strong>Jiafei Duan</strong>, Samson Yu, Nicholas Tan, Li Yi, Cheston Tan</p>
+            <div class="publication-links"><a href="https://arxiv.org/abs/2206.10665" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2022" data-selected="false" data-search="ABCDE: An Agent-Based Cognitive Development Environment Jieyi Ye Jiafei Duan Samson Yu Bihan Wen Cheston Tan CVPR Workshop 2022">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">CVPR Workshop</span><span class="pub-year">2022</span></div>
+            <h3><a href="https://arxiv.org/abs/2206.04909">ABCDE: An Agent-Based Cognitive Development Environment</a></h3>
+            <p class="publication-authors">Jieyi Ye, <strong>Jiafei Duan</strong>, Samson Yu, Bihan Wen, Cheston Tan</p>
+            <div class="publication-links"><a href="https://arxiv.org/abs/2206.04909" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2021" data-selected="false" data-search="AVoE: A Synthetic 3D Dataset on Understanding Violation of Expectation for Artificial Cognition Arijit Dasgupta Jiafei Duan Marcelo H. Ang Jr Cheston Tan NeurIPS Workshop 2021">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">NeurIPS Workshop</span><span class="pub-year">2021</span></div>
+            <h3><a href="https://arxiv.org/abs/2110.05836">AVoE: A Synthetic 3D Dataset on Understanding Violation of Expectation for Artificial Cognition</a></h3>
+            <p class="publication-authors">Arijit Dasgupta, <strong>Jiafei Duan</strong>, Marcelo H. Ang Jr, Cheston Tan</p>
+            <div class="publication-links"><a href="https://arxiv.org/abs/2110.05836" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2021" data-selected="false" data-search="SPACE: A Simulator for Physical Interactions and Causal Learning in 3D Environments Jiafei Duan Samson Yu Cheston Tan ICCV Workshop 2021">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">ICCV Workshop</span><span class="pub-year">2021</span></div>
+            <h3><a href="https://arxiv.org/abs/2108.06180">SPACE: A Simulator for Physical Interactions and Causal Learning in 3D Environments</a></h3>
+            <p class="publication-authors"><strong>Jiafei Duan</strong>, Samson Yu, Cheston Tan</p>
+            <div class="publication-links"><a href="https://arxiv.org/abs/2108.06180" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="publication" data-year="2020" data-selected="false" data-search="ActioNet: Interactive End-to-End Platform for Task-Based Data Collection and Augmentation in 3D Environment Jiafei Duan Samson Yu Hui Li Tan Cheston Tan ICIP 2020">
+
+          <div class="pub-body"><div class="pub-kicker"><span class="pub-venue">ICIP</span><span class="pub-year">2020</span></div>
+            <h3><a href="https://arxiv.org/abs/2010.01357">ActioNet: Interactive End-to-End Platform for Task-Based Data Collection and Augmentation in 3D Environment</a></h3>
+            <p class="publication-authors"><strong>Jiafei Duan</strong>, Samson Yu, Hui Li Tan, Cheston Tan</p>
+            <div class="publication-links"><a href="https://arxiv.org/abs/2010.01357" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/SamsonYuBaiJian/actionet" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=nZAegJgGe8E" target="_blank" rel="noopener noreferrer">Video <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+<!-- PUBLICATIONS:END -->
+      </div>
+      <div class="publication-empty" hidden><h3>No matching publications.</h3><p>Try a different title, author, venue, or year.</p><button class="button button-secondary" type="button" id="reset-publications">Clear filters</button></div>
+      <div class="publication-footer"><button class="button button-secondary" id="show-all-publications" type="button" hidden>View all 48 publications <span aria-hidden="true">↓</span></button><p>* Equal contribution · † Second authors · ‡ Equal advising · § Core contributors</p></div>
+    </section>
+
+    <section class="people-section" id="team" aria-labelledby="team-title"><div class="container section">
+      <div class="section-heading"><div><p class="eyebrow">03 / OUR PEOPLE</p><h2 id="team-title">Great research starts<br>with curious people.</h2></div><p>A growing community working at the intersection of machine learning, robotics, and the physical world.</p></div>
+      <div class="director-card"><img class="pi-photo" src="profile-jiafei.jpg" alt="Portrait of Jiafei Duan" width="240" height="240" loading="lazy" /><div class="director-copy"><p class="eyebrow">LAB DIRECTOR</p><h3>Jiafei Duan</h3><p class="director-role">Presidential Young Professor · NUS School of Computing</p><p>Jiafei leads MAGIC Lab at the National University of Singapore. He completed his PhD at the University of Washington, co-advised by Ranjay Krishna and Dieter Fox.</p><div class="profile-links"><a href="https://jiafei1224.github.io/">Website ↗</a><a href="https://scholar.google.com/citations?user=d1WCSJIAAAAJ">Scholar ↗</a><a href="https://jiafei1224.github.io/files/Jiafei_Duan_CV_Latest.pdf">CV ↗</a><a href="https://twitter.com/djiafei">X ↗</a><a href="mailto:duanj1@nus.edu.sg">Email ↗</a></div></div></div>
+      <div class="people-grid"><div class="people-group"><h3>PhD students</h3><ul><li><a href="https://orcid.org/0009-0008-2042-7542" rel="noopener noreferrer" target="_blank">Keerthi Vasan Murugan</a><span class="member-degree"></span></li><li><a href="https://scholar.google.com/citations?user=1RyWgLgAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Tan Sang Nguyen</a><span class="member-degree"></span></li><li><a href="https://mayurdeshmukh10.github.io/" rel="noopener noreferrer" target="_blank">Mayur Deshmukh</a><span class="member-degree"></span></li><li><a href="https://scholar.google.com/citations?user=7lT8oQsAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Minghui Lin</a><span class="member-degree"></span></li></ul></div>
+<div class="people-group"><h3>Postdoctoral researcher</h3><ul><li><a href="https://scholar.google.com/citations?user=iUUpAswAAAAJ&amp;hl=zh-CN" rel="noopener noreferrer" target="_blank">Zichen Geng</a><span class="member-degree"></span></li></ul></div>
+<div class="people-group"><h3>Research assistants</h3><ul><li><a href="https://shailes-h.github.io/" rel="noopener noreferrer" target="_blank">Shailesh</a><span class="member-degree"></span></li><li><a href="https://yichatani.github.io/" rel="noopener noreferrer" target="_blank">Yicheng Ma</a><span class="member-degree"></span></li></ul></div>
+<div class="people-group"><h3>Master’s & undergraduate students</h3><ul><li><a href="https://www.linkedin.com/in/jianuo-jiang-031112-nicole/" rel="noopener noreferrer" target="_blank">Jiang Jianuo</a><span class="member-degree">Master’s student</span></li><li><a href="https://scholar.google.com/citations?user=WskJ5W0AAAAJ&amp;hl=zh-CN" rel="noopener noreferrer" target="_blank">Xuanwei Liu</a><span class="member-degree">Master’s student</span></li><li><a href="https://www.linkedin.com/in/zhongyi-luo-7ba37124a/" rel="noopener noreferrer" target="_blank">Zhongyi Luo</a><span class="member-degree">Master’s student</span></li><li><a href="https://www.linkedin.com/in/ruiyi-chen-nus" rel="noopener noreferrer" target="_blank">Ruiyi Chen</a><span class="member-degree">Master’s student</span></li><li><a href="https://lalayang123456-ctrl.github.io/" rel="noopener noreferrer" target="_blank">Gang Yang</a><span class="member-degree">Master’s student</span></li></ul></div>
+<div class="people-group"><h3>Visiting students</h3><ul><li><a href="https://zhaofangguo.github.io/homepage/" rel="noopener noreferrer" target="_blank">Fangguo Zhao</a><span class="member-degree">PhD student</span></li><li><a href="https://jianmanlincjx.github.io/Jianman-lin.github.io/" rel="noopener noreferrer" target="_blank">Jianman Lin</a><span class="member-degree">Master’s student</span></li></ul></div>
+</div>
+      <details class="alumni"><summary>Our alumni <span>Where their journeys continue <span aria-hidden="true">+</span></span></summary><ul class="alumni-list">
+<li><a href="https://hq-fang.github.io/">Haoquan Fang</a> (Stanford PhD)</li>
+<li><a href="https://shuoliu1024.github.io/">Shuo Liu</a> (Research Engineer at Cortex AI)</li>
+<li><a href="https://xsl.ing/">Shanli Xing</a> (CMU PhD)</li>
+<li><a href="https://junwang0510.github.io/">Jun Wang (2023-2024)</a> SWE Google</li>
+<li>Ye Jie (2021-2022) SWE at Shopee</li>
+<li><a href="https://wpumacay.github.io/">Wilbert Pumacay (2023-2025)</a> AI2 Predoctoral Investigator</li>
+<li><a href="https://arijitdasgupta.com/">Arijit Dasgupta (2021-2022)</a> MIT PhD</li>
+</ul></details>
+    </div></section>
+
+    <section class="section container" id="robots" aria-labelledby="robots-title">
+      <div class="section-heading"><div><p class="eyebrow">04 / OUR HARDWARE</p><h2 id="robots-title">Meet the robots.</h2></div><p>From dexterous hands to humanoids. A shared platform for testing ideas in the real world.</p></div>
+      <div class="robot-grid">
+<div class="robot-card">
+<img alt="Flexiv Rizon 4s robot arm" decoding="async" loading="lazy" src="robot-flexiv-rizon-4s.png"/>
+<h3>Flexiv Rizon 4s</h3>
+</div>
+<div class="robot-card">
+<img alt="SO-101 robot arms" decoding="async" loading="lazy" src="robot-so-101.jpg"/>
+<h3>SO-101</h3>
+</div>
+<div class="robot-card">
+<img alt="MolmoAct2 YAMS dual-arm rig" decoding="async" loading="lazy" src="robot-yams.webp"/>
+<h3>MolmoAct2 YAMS</h3>
+</div>
+<div class="robot-card">
+<img alt="G1 humanoid robot" decoding="async" loading="lazy" src="robot-g1.png"/>
+<h3>G1</h3>
+</div>
+<div class="robot-card">
+<img alt="OpenYAM dual-arm robot" decoding="async" loading="lazy" src="robot-openyam.png"/>
+<h3>OpenYAM</h3>
+</div>
+<div class="robot-card">
+<img alt="Franka FR3 robot arm" decoding="async" loading="lazy" src="robot-franka-fr3.png"/>
+<h3>Franka FR3</h3>
+</div>
+<div class="robot-card">
+<img alt="Flexiv Enlight robot arm" decoding="async" loading="lazy" src="robot-flexiv-enlight.png"/>
+<h3>Flexiv Enlight</h3>
+</div>
+<div class="robot-card">
+<img alt="Sharpa robotic hand" decoding="async" loading="lazy" src="robot-sharpa-hands.png"/>
+<h3>Sharpa Hands</h3>
+</div>
+</div>
+      <p class="section-footnote">Our platform is growing. More robots to come.</p>
+    </section>
+
+    <section class="lab-life container" aria-labelledby="life-title"><div class="life-copy"><p class="eyebrow">BEYOND THE BENCHMARKS</p><h2 id="life-title">A lab.<br>A team.<br>A shared curiosity.</h2><p>Building robots is a team effort. So is building a place where ambitious ideas can grow.</p><span class="location-label">SINGAPORE · NUS</span></div><div class="life-photos"><h3 class="sr-only" id="group-photo-heading">Life at MAGIC Lab</h3><div aria-labelledby="group-photo-heading" aria-roledescription="carousel" class="photo-carousel" role="region">
+<div aria-label="Group photos. Swipe or use the arrow keys to browse." class="photo-track" id="group-photo-track" tabindex="0">
+<div aria-label="1 of 2: Latest group photo" aria-roledescription="slide" class="photo-slide" role="group">
+<img alt="MAGIC Lab members gathered around a table for a group dinner" height="3024" loading="lazy" src="group-photo-2026-11.jpg" width="4032"/>
+</div>
+<div aria-label="2 of 2: Previous group photo" aria-roledescription="slide" class="photo-slide" role="group">
+<img alt="MAGIC Lab's previous group photo" height="3024" loading="lazy" src="ca.png" width="4032"/>
+</div>
+</div>
+<div class="photo-controls" hidden="">
+<button aria-controls="group-photo-track" aria-label="Previous group photo" class="photo-arrow" data-photo-prev="" type="button">←</button>
+<div class="photo-pagination">
+<div aria-label="Choose a group photo" class="photo-dots" role="group">
+<button aria-controls="group-photo-track" aria-label="Show latest group photo" aria-pressed="true" class="photo-dot" data-photo-index="0" type="button"><span></span></button>
+<button aria-controls="group-photo-track" aria-label="Show previous group photo" aria-pressed="false" class="photo-dot" data-photo-index="1" type="button"><span></span></button>
+</div>
+<span aria-atomic="true" aria-live="polite" class="photo-status">1 / 2 · Latest group photo</span>
+</div>
+<button aria-controls="group-photo-track" aria-label="Next group photo" class="photo-arrow" data-photo-next="" type="button">→</button>
+</div>
+</div></div></section>
+
+    <section class="join-section" id="join" aria-labelledby="join-title"><div class="container join-grid"><div><p class="eyebrow">05 / JOIN MAGIC LAB</p><h2 id="join-title">Help shape what<br>robots do next.</h2><p>We’re looking for people who are excited about bringing AI into the physical world. Bring your curiosity. Build something that matters.</p><a class="plain-link" href="mailto:duanj1@nus.edu.sg">Get in touch <span aria-hidden="true">↗</span></a></div><div class="openings"><article><span class="position-type">FULL-TIME · PAID</span><h3>Research Engineers & Assistants</h3><p>Work on frontier robotics research. Prior robotics experience is welcome, but not required.</p><a class="button button-primary" href="https://forms.gle/2XWxqKgmFtHRFzrQ8">Apply to the lab <span aria-hidden="true">↗</span></a><small>After applying, reach out by email.</small></article><article><span class="position-type">GRADUATE RESEARCH</span><h3>PhD students</h3><p>Two openings for the upcoming admissions cycle at NUS School of Computing.</p><a class="plain-link" href="https://www.comp.nus.edu.sg/programmes/pg/phdcs/application/">Explore PhD admissions <span aria-hidden="true">↗</span></a></article></div></div><div class="container singapore-note" id="why-singapore"><span>WHY SINGAPORE?</span><p>A global meeting point for robotics research, ambitious startups, and industry. Build your research career in a connected international community.</p></div></section>
+  </main>
+  <footer class="site-footer" id="contact"><div class="container footer-main"><div><a class="footer-brand" href="#top">MAGIC<span>LAB</span></a><p>Manipulation and General Intelligence Control</p><p>National University of Singapore<br>School of Computing</p></div><div class="footer-contact"><p class="eyebrow">LET’S CONNECT</p><a href="mailto:duanj1@nus.edu.sg">duanj1@nus.edu.sg <span aria-hidden="true">↗</span></a><div class="footer-social"><a href="https://github.com/MAGICLAB-NUS">GitHub ↗</a><a href="https://scholar.google.com/citations?user=d1WCSJIAAAAJ">Google Scholar ↗</a></div></div></div><details class="visitor-details container"><summary>Global visitors</summary><img src="https://github-visitor-counter-tau.vercel.app/api?repo=MAGIC-AILab/magic-ailab.github.io&amp;theme=github&amp;columns=4&amp;maxflags=12&amp;label=Visitors&amp;showcount=true" alt="Visitor counter showing countries of visitors to the MAGIC Lab website" loading="lazy" /></details><div class="container footer-bottom"><span>© <span id="current-year">2026</span> MAGIC Lab · Singapore</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
 </html>
