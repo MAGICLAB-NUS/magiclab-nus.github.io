@@ -59,16 +59,12 @@ p {margin:0 0 20px}
 .eyebrow {font:600 12px/1.5 var(--sans);letter-spacing:.08em;color:var(--accent);margin-bottom:14px}
 .site-header {position:sticky;top:0;z-index:20;background:var(--header);backdrop-filter:blur(12px)}
 .header-inner {height:102px;display:flex;align-items:center;gap:24px}
-.header-brands {display:flex;align-items:center;gap:20px;flex-shrink:0}
-.brand {display:flex;flex-direction:column;align-items:center;flex-shrink:0}
-.brand img {width:156px;height:39px;object-fit:contain}
-.brand>span {font-size:6px;font-weight:600;letter-spacing:.17em;color:var(--muted)}
-.university-brand {border-left:1px solid var(--line);padding:8px 0 8px 20px}
-.university-brand img {width:140px;height:auto}
+.university-brand {display:block;flex-shrink:0}
+.university-brand img {width:184px;height:auto}
 .nus-dark {display:none}
 [data-theme="dark"] .nus-light {display:none}
 [data-theme="dark"] .nus-dark {display:block}
-[data-theme="dark"] .brand img {filter:invert(1) hue-rotate(180deg) brightness(1.35);mix-blend-mode:screen}
+[data-theme="dark"] .hero-logo {filter:invert(1) hue-rotate(180deg) brightness(1.35);mix-blend-mode:screen}
 .site-nav {display:flex;align-items:center;gap:23px;margin-left:auto;font-size:14px;font-weight:600;white-space:nowrap}
 .site-nav a {padding:10px 0}
 .site-nav a[aria-current] {color:var(--accent)}
@@ -82,7 +78,8 @@ p {margin:0 0 20px}
 .hero {position:relative;isolation:isolate}
 .hero::before {content:"";position:absolute;inset:-102px 0 0;z-index:-1;background:linear-gradient(var(--hero-wash),var(--paper)),url("assets/publications/force2act.jpg") center 52%/cover no-repeat}
 .hero-intro {text-align:center;padding-block:64px 78px;max-width:1000px}
-.hero h1 {margin-bottom:22px}
+.hero h1 {margin-bottom:22px;line-height:0}
+.hero-logo {width:min(520px,100%);height:auto;margin-inline:auto;mix-blend-mode:multiply}
 .hero p {font-size:21px;line-height:1.7;color:var(--muted);margin-bottom:22px}
 .hero-topics {display:flex;align-items:center;justify-content:center;gap:15px;font-size:13px;color:var(--accent);font-weight:600}
 .hero-topics span {color:var(--muted)}
@@ -226,10 +223,7 @@ input::placeholder {color:var(--muted)}
 @media(min-width:1500px) {.container {width:min(1200px,calc(100% - 100px))}.hero-intro {max-width:1050px}.lead-story h2 {font-size:43px}}
 @media(max-width:1100px) {
   .header-inner {gap:18px}
-  .header-brands {gap:15px}
-  .brand img {width:135px;height:auto}
-  .university-brand {padding-left:15px}
-  .university-brand img {width:122px}
+  .university-brand img {width:170px}
   .site-nav {gap:18px;font-size:13px}
   .lead-story {gap:35px}
   .lead-story h2 {font-size:34px}
@@ -253,7 +247,6 @@ input::placeholder {color:var(--muted)}
   .section {padding-block:60px}
   h2 {font-size:31px}
   .hero-intro {padding-block:45px 56px}
-  .hero h1 {font-size:52px}
   .hero p {font-size:18px}
   .lead-story {gap:28px}
   .lead-story h2 {font-size:29px}
@@ -337,16 +330,12 @@ input::placeholder {color:var(--muted)}
 @media(max-width:420px) {
   .container {width:calc(100% - 36px)}
   .header-inner {width:calc(100% - 24px);height:78px;gap:8px}
-  .header-brands {gap:10px}
-  .brand img {width:clamp(87px,25vw,104px)}
-  .brand>span {font-size:4px;letter-spacing:.12em}
-  .university-brand {padding-left:10px}
-  .university-brand img {width:clamp(88px,25vw,104px)}
+  .university-brand img {width:160px}
   .header-actions {gap:0}
   .theme-toggle,.menu-toggle {width:32px;height:40px;padding:6px}
   .site-nav {top:78px;padding-inline:14px}
   .hero-intro {padding-block:32px 45px}
-  .hero h1 {font-size:43px;margin-bottom:19px}
+  .hero h1 {margin-bottom:19px}
   .hero p {font-size:16px}
   .hero-topics {gap:9px;font-size:11px}
   .lead-story h2 {font-size:29px}
