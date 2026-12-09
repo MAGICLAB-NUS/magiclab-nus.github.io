@@ -16,7 +16,8 @@ Open http://localhost:8000/.
 
 - `index.html`: research areas, news, people, robots, recruitment, and lab photos.
 - `styles.css`: responsive layout and visual styling.
-- `script.js`: navigation, publication filtering, accessible video controls, and the photo carousel.
+- `script.js`: navigation, theme switching, publication filtering, accessible video controls, and the photo carousel.
+- `theme.js`: restores a saved theme before rendering. The default theme is light; readers can switch to dark from the header.
 - `data/publications.json`: publication titles, complete author lists, venues, awards, resource links, and featured selections.
 
 After editing publication data, regenerate the publication HTML:
@@ -33,11 +34,14 @@ The December 9, 2026 refresh uses the publication metadata at https://jiafei1224
 
 Featured publication previews in `assets/publications/` are stills from the research videos on Jiafei Duan's website. `assets/media/force2act-demo.mp4` is a short, silent excerpt of the Force2Act demo from that site. It loads when visible, pauses offscreen, and does not automatically play when reduced motion or data saving is requested. The original robot images and lab photos are retained.
 
+The editorial layout takes inspiration from https://clear-nus.github.io/: serif headings, a centered introduction, and image-led research stories. All content and research imagery remain MAGIC Lab’s. The NUS Computing logos come from the official School of Computing website (https://www.comp.nus.edu.sg/). Typography uses Noto Serif and Noto Sans Display through Google Fonts, with local system fallbacks.
+
 ## Before publishing
 
 ```sh
 python3 scripts/build_publications.py
 node --check script.js
+node --check theme.js
 git diff --check
 ```
 

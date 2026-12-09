@@ -2,6 +2,22 @@
 
 document.documentElement.classList.add("js");
 
+const themeToggle = document.querySelector(".theme-toggle");
+function updateThemeControl() {
+  const dark = document.documentElement.dataset.theme === "dark";
+  themeToggle.setAttribute("aria-pressed", String(dark));
+  themeToggle.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
+  document.querySelector('meta[name="theme-color"]').content = dark ? "#11151c" : "#ffffff";
+}
+themeToggle.addEventListener("click", () => {
+  const theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = theme;
+  try { localStorage.setItem("magic-theme", theme); } catch (_) { /* Storage may be disabled. */ }
+  updateThemeControl();
+});
+updateThemeControl();
+themeToggle.hidden = false;
+
 const header = document.querySelector(".site-header");
 const menuToggle = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".site-nav");
@@ -24,7 +40,7 @@ document.addEventListener("keydown", event => {
     menuToggle.focus();
   }
 });
-window.matchMedia("(min-width: 801px)").addEventListener("change", event => {
+window.matchMedia("(min-width: 1001px)").addEventListener("change", event => {
   if (event.matches) closeMenu();
 });
 

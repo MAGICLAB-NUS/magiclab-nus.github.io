@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>MAGIC Lab — Robot Learning & Embodied AI at NUS</title>
   <meta name="description" content="MAGIC Lab at the National University of Singapore. We build robotic intelligence that perceives, reasons, and acts in the physical world." />
-  <meta name="theme-color" content="#0b1016" />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="canonical" href="https://magiclab-nus.github.io/" />
   <meta property="og:title" content="MAGIC Lab — Intelligence for the physical world" />
   <meta property="og:description" content="Robot learning, embodied AI, and general-purpose manipulation at NUS School of Computing." />
@@ -13,6 +13,10 @@
   <meta property="og:url" content="https://magiclab-nus.github.io/" />
   <meta property="og:image" content="https://magiclab-nus.github.io/group-photo-2026-11.jpg" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <script src="theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Display:wght@400;500;600;700&family=Noto+Serif:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <script src="script.js" defer></script>
 </head>
@@ -22,47 +26,65 @@
     <div class="container header-inner">
       <div class="header-brands">
         <a class="brand" href="#top" aria-label="MAGIC Lab home"><img src="magic-logo.png" width="1400" height="350" alt="MAGIC Lab" /><span>NUS · SCHOOL OF COMPUTING</span></a>
-        <a class="university-brand" href="https://www.comp.nus.edu.sg/" aria-label="NUS School of Computing"><img src="assets/nus-computing-logo.svg" width="268" height="48" alt="National University of Singapore — Computing" /></a>
+        <a class="university-brand" href="https://www.comp.nus.edu.sg/" aria-label="NUS School of Computing"><img class="nus-light" src="assets/nus-computing-logo-color.png" width="621" height="122" alt="National University of Singapore — Computing" /><img class="nus-dark" src="assets/nus-computing-logo.svg" width="268" height="48" alt="National University of Singapore — Computing" /></a>
       </div>
-      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span>Menu</span><span aria-hidden="true">☰</span></button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="#research">Research</a><a href="#publications">Publications</a><a href="#team">People</a><a href="#robots">Robots</a><a class="nav-join" href="#join">Join us <span aria-hidden="true">↗</span></a>
+        <a href="#top">Home</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#team">People</a><a href="#robots">Robots</a><a href="#join">Join us</a>
       </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" hidden><svg class="moon-icon" viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z" fill="currentColor"/></svg><svg class="sun-icon" viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" stroke="currentColor" stroke-width="1.7"/></svg></button>
+        <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
+      </div>
     </div>
   </header>
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-copy" id="about">
-          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> MAGIC LAB / NATIONAL UNIVERSITY OF SINGAPORE</p>
-          <h1 id="hero-title">Intelligence for<br> the <span>physical world.</span></h1>
-          <p class="hero-description">We teach robots to perceive, reason, and act.<br class="desktop-break"> Building the foundations of embodied intelligence, from learning in simulation to doing in the real world.</p>
-          <div class="hero-actions"><a class="button button-primary" href="#publications">Explore our research <span aria-hidden="true">↗</span></a><a class="plain-link" href="#join">Build with us <span aria-hidden="true">→</span></a></div>
-          <p class="hero-affiliation">Led by <a href="https://jiafei1224.github.io/">Jiafei Duan</a> · NUS School of Computing</p>
-        </div>
-        <div class="hero-visual">
-          <div class="visual-topline"><span><span class="status-dot" aria-hidden="true"></span> RESEARCH IN ACTION</span><span>01 / FORCE2ACT</span></div>
-          <div class="hero-video-wrap"><video id="hero-video" muted loop playsinline preload="none" poster="assets/publications/force2act.jpg" aria-label="Force2Act robot demonstrations of compliant manipulation"><source data-src="assets/media/force2act-demo.mp4" type="video/mp4" /></video><button class="video-toggle" type="button" aria-controls="hero-video" aria-label="Play research demo" hidden><span aria-hidden="true">▶</span> Play demo</button></div>
-          <a class="visual-caption" href="https://magiclab-nus.github.io/Force2Act/"><span><strong>Learning to act. Learning to feel.</strong><small>Force-aware, compliant robot manipulation.</small></span><span class="circle-arrow" aria-hidden="true">↗</span></a>
-          <div class="visual-bottomline"><span>PERCEIVE</span><span aria-hidden="true">→</span><span>REASON</span><span aria-hidden="true">→</span><span>ACT</span></div>
-        </div>
+      <div class="container hero-intro">
+        <h1 id="hero-title">MAGIC Lab</h1>
+        <p>Manipulation and General Intelligence Control Lab at NUS.<br>Learning to perceive, reason, and act in the physical world.</p>
+        <div class="hero-topics"><a href="#research">Robot learning</a><span aria-hidden="true">·</span><a href="#research">Embodied AI</a><span aria-hidden="true">·</span><a href="#research">Manipulation</a></div>
       </div>
-      <div class="container recruiting-strip"><span class="recruiting-label">WE’RE GROWING</span><p>Curious minds. Ambitious research. Real robots.</p><a href="#join">Explore open positions <span aria-hidden="true">↗</span></a></div>
     </section>
 
-    <section class="section container" id="research" aria-labelledby="research-title">
-      <div class="section-heading"><div><p class="eyebrow">01 / OUR RESEARCH</p><h2 id="research-title">From perception to possibility.</h2></div><p>We study the building blocks of robotic intelligence: how machines understand the world, learn useful skills, and put them into practice.</p></div>
+    <section class="featured-section container" aria-labelledby="featured-title">
+      <h2 id="featured-title" class="sr-only">Featured research</h2>
+      <article class="lead-story">
+        <div class="story-media hero-video-wrap"><video id="hero-video" muted loop playsinline preload="none" poster="assets/publications/force2act.jpg" aria-label="Force2Act robot demonstrations of compliant manipulation"><source data-src="assets/media/force2act-demo.mp4" type="video/mp4" /></video><button class="video-toggle" type="button" aria-controls="hero-video" aria-label="Play research demo" hidden><span aria-hidden="true">▶</span> Play demo</button></div>
+        <div class="lead-story-copy">
+          <div class="story-tags"><span>Robot learning</span><span>Manipulation</span><span>Preprint</span></div>
+          <h2><a href="https://magiclab-nus.github.io/Force2Act/">Force2Act: Learning to act, learning to feel</a></h2>
+          <p>A force-aware visuomotor policy for generalizable, compliant robot manipulation. Teaching robots to respond to contact with the physical world.</p>
+          <div class="story-meta"><span>MAGIC Lab</span><time datetime="2026-11">November 2026</time></div>
+          <a class="plain-link" href="https://magiclab-nus.github.io/Force2Act/">Explore the project <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <div class="story-grid">
+        <article class="research-story"><a class="story-image" href="https://omniact.github.io/" aria-label="Explore OmniAct"><img src="assets/publications/omniact.jpg" width="800" height="450" alt="OmniAct research preview" loading="lazy" /></a><div class="story-tags"><span>Embodied AI</span><span>Preprint</span></div><h3><a href="https://omniact.github.io/">OmniAct: One policy, one million embodiments</a></h3><p>Exploring general-purpose robot policies across diverse embodiments.</p><div class="story-meta"><span>Research</span><time datetime="2026-11">November 2026</time></div></article>
+        <article class="research-story"><a class="story-image" href="https://magiclab-nus.github.io/BiCAT/" aria-label="Explore BiCAT"><img src="assets/publications/bicat.jpg" width="800" height="450" alt="BiCAT bimanual robot manipulation" loading="lazy" /></a><div class="story-tags"><span>Manipulation</span><span>Preprint</span></div><h3><a href="https://magiclab-nus.github.io/BiCAT/">BiCAT: Learning to coordinate two robot arms</a></h3><p>Bimanual coordination action tokenization for coordinated robot manipulation.</p><div class="story-meta"><span>Research</span><time datetime="2026-11">November 2026</time></div></article>
+        <article class="research-story"><a class="story-image" href="https://magiclab-nus.github.io/LIT/" aria-label="Explore Latent Interface Training"><img src="assets/publications/lit.jpg" width="800" height="450" alt="Latent Interface Training research preview" loading="lazy" /></a><div class="story-tags"><span>Foundation models</span><span>Preprint</span></div><h3><a href="https://magiclab-nus.github.io/LIT/">Breaking the vision-action shortcut</a></h3><p>Latent Interface Training for generalizable robotics foundation models.</p><div class="story-meta"><span>Research</span><time datetime="2026">2026</time></div></article>
+      </div>
+    </section>
+
+    <section class="section container" id="news" aria-labelledby="news-title">
+      <div class="section-heading"><h2 id="news-title">Latest news</h2><a class="plain-link" href="#publications">Browse our papers <span aria-hidden="true">→</span></a></div>
+      <div class="news-grid">
+        <article><span class="news-label">New research</span><h3><a href="https://omniact.github.io/">Introducing OmniAct</a></h3><p>One policy, one million embodiments. Explore our latest work on general-purpose robot learning.</p><time datetime="2026-11">November 2026</time></article>
+        <article><span class="news-label">New research</span><h3><a href="https://magiclab-nus.github.io/Force2Act/">Robots that learn from contact</a></h3><p>Force2Act brings force awareness to compliant manipulation.</p><time datetime="2026-11">November 2026</time></article>
+        <article><span class="news-label">Join the lab</span><h3><a href="#join">We’re growing our team</a></h3><p>Open positions for research engineers, research assistants, and PhD students at NUS.</p><a class="plain-link" href="#join">Explore opportunities <span aria-hidden="true">→</span></a></article>
+      </div>
+    </section>
+
+    <section class="research-section" id="research" aria-labelledby="research-title"><div class="container section">
+      <div class="section-heading"><h2 id="research-title">What we work on</h2><p>The building blocks of intelligence for the physical world.</p></div>
       <div class="research-grid">
-        <article class="research-area"><div class="research-number">01 <span aria-hidden="true">↗</span></div><h3>Foundation models<br> for action</h3><p>Connecting vision, language, and action to build robots that reason and generalize across tasks and embodiments.</p><a href="https://github.com/allenai/molmoact2">MolmoAct2 <span aria-hidden="true">↗</span></a></article>
-        <article class="research-area"><div class="research-number">02 <span aria-hidden="true">↗</span></div><h3>Dexterous & compliant<br> manipulation</h3><p>Learning coordinated, contact-aware skills that let robots interact with the complexity of the physical world.</p><a href="https://magiclab-nus.github.io/Force2Act/">Force2Act <span aria-hidden="true">↗</span></a></article>
-        <article class="research-area"><div class="research-number">03 <span aria-hidden="true">↗</span></div><h3>Data, simulation<br> & evaluation</h3><p>Building open datasets and benchmarks to train, test, and understand physical intelligence at scale.</p><a href="https://robocolosseum.ai/">RoboColosseum <span aria-hidden="true">↗</span></a></article>
+        <article class="research-area"><h3>Foundation models for action</h3><p>Connecting vision, language, and action to build robots that reason and generalize across tasks and embodiments.</p><a class="plain-link" href="https://github.com/allenai/molmoact2">MolmoAct2 <span aria-hidden="true">→</span></a></article>
+        <article class="research-area"><h3>Dexterous & compliant manipulation</h3><p>Learning coordinated, contact-aware skills that let robots interact with the complexity of the physical world.</p><a class="plain-link" href="https://magiclab-nus.github.io/Force2Act/">Force2Act <span aria-hidden="true">→</span></a></article>
+        <article class="research-area"><h3>Data, simulation & evaluation</h3><p>Building open datasets and benchmarks to train, test, and understand physical intelligence at scale.</p><a class="plain-link" href="https://robocolosseum.ai/">RoboColosseum <span aria-hidden="true">→</span></a></article>
       </div>
-    </section>
-
-    <section class="news-band" id="news" aria-label="Latest from the lab"><div class="container news-inner"><div><p class="eyebrow">LATEST FROM THE LAB</p><h2>What’s new.</h2></div><div class="news-items"><article><time datetime="2026-11">NOV 2026</time><a href="https://omniact.github.io/">OmniAct: one policy, one million embodiments. <span aria-hidden="true">↗</span></a></article><article><time datetime="2026-11">NOV 2026</time><a href="https://magiclab-nus.github.io/Force2Act/">Introducing Force2Act and force-aware manipulation. <span aria-hidden="true">↗</span></a></article><article><time datetime="2026-11">NOV 2026</time><a href="https://magiclab-nus.github.io/BiCAT/">BiCAT: coordinated learning for two robot arms. <span aria-hidden="true">↗</span></a></article></div></div></section>
+    </div></section>
 
     <section class="section container" id="publications" aria-labelledby="publications-title">
-      <div class="section-heading"><div><p class="eyebrow">02 / PUBLICATIONS</p><h2 id="publications-title">Ideas into action.</h2></div><a class="plain-link" href="https://scholar.google.com/citations?user=d1WCSJIAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a></div>
+      <div class="section-heading"><h2 id="publications-title">Publications</h2><a class="plain-link" href="https://scholar.google.com/citations?user=d1WCSJIAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a></div>
       <p class="section-intro">Recent work from our lab and collaborators, alongside the research that brought us here.</p>
       <div class="publication-controls" hidden>
         <div class="publication-tabs" role="group" aria-label="Publication selection"><button type="button" data-view="selected" aria-pressed="true">Selected work</button><button type="button" data-view="all" aria-pressed="false">All publications</button></div>
@@ -463,7 +485,7 @@
     </section>
 
     <section class="people-section" id="team" aria-labelledby="team-title"><div class="container section">
-      <div class="section-heading"><div><p class="eyebrow">03 / OUR PEOPLE</p><h2 id="team-title">Great research starts<br> with curious people.</h2></div><p>A growing community working at the intersection of machine learning, robotics, and the physical world.</p></div>
+      <div class="section-heading"><h2 id="team-title">Our people</h2><p>A growing community working at the intersection of machine learning, robotics, and the physical world.</p></div>
       <div class="director-card"><img class="pi-photo" src="profile-jiafei.jpg" alt="Portrait of Jiafei Duan" width="240" height="240" loading="lazy" /><div class="director-copy"><p class="eyebrow">LAB DIRECTOR</p><h3>Jiafei Duan</h3><p class="director-role">Presidential Young Professor · NUS School of Computing</p><p>Jiafei leads MAGIC Lab at the National University of Singapore. He completed his PhD at the University of Washington, co-advised by Ranjay Krishna and Dieter Fox.</p><div class="profile-links"><a href="https://jiafei1224.github.io/">Website ↗</a><a href="https://scholar.google.com/citations?user=d1WCSJIAAAAJ">Scholar ↗</a><a href="https://jiafei1224.github.io/files/Jiafei_Duan_CV_Latest.pdf">CV ↗</a><a href="https://twitter.com/djiafei">X ↗</a><a href="mailto:duanj1@nus.edu.sg">Email ↗</a></div></div></div>
       <div class="people-grid"><div class="people-group"><h3>PhD students</h3><ul><li><a href="https://orcid.org/0009-0008-2042-7542" rel="noopener noreferrer" target="_blank">Keerthi Vasan Murugan</a><span class="member-degree"></span></li><li><a href="https://scholar.google.com/citations?user=1RyWgLgAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Tan Sang Nguyen</a><span class="member-degree"></span></li><li><a href="https://mayurdeshmukh10.github.io/" rel="noopener noreferrer" target="_blank">Mayur Deshmukh</a><span class="member-degree"></span></li><li><a href="https://scholar.google.com/citations?user=7lT8oQsAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Minghui Lin</a><span class="member-degree"></span></li></ul></div>
 <div class="people-group"><h3>Postdoctoral researcher</h3><ul><li><a href="https://scholar.google.com/citations?user=iUUpAswAAAAJ&amp;hl=zh-CN" rel="noopener noreferrer" target="_blank">Zichen Geng</a><span class="member-degree"></span></li></ul></div>
@@ -483,7 +505,7 @@
     </div></section>
 
     <section class="section container" id="robots" aria-labelledby="robots-title">
-      <div class="section-heading"><div><p class="eyebrow">04 / OUR HARDWARE</p><h2 id="robots-title">Meet the robots.</h2></div><p>From dexterous hands to humanoids. A shared platform for testing ideas in the real world.</p></div>
+      <div class="section-heading"><h2 id="robots-title">Lab robots</h2><p>From dexterous hands to humanoids. A shared platform for testing ideas in the real world.</p></div>
       <div class="robot-grid">
 <div class="robot-card">
 <img alt="Flexiv Rizon 4s robot arm" decoding="async" loading="lazy" src="robot-flexiv-rizon-4s.png"/>
@@ -521,7 +543,7 @@
       <p class="section-footnote">Our platform is growing. More robots to come.</p>
     </section>
 
-    <section class="lab-life container" aria-labelledby="life-title"><div class="life-copy"><p class="eyebrow">BEYOND THE BENCHMARKS</p><h2 id="life-title">A lab.<br> A team.<br> A shared curiosity.</h2><p>Building robots is a team effort. So is building a place where ambitious ideas can grow.</p><span class="location-label">SINGAPORE · NUS</span></div><div class="life-photos"><h3 class="sr-only" id="group-photo-heading">Life at MAGIC Lab</h3><div aria-labelledby="group-photo-heading" aria-roledescription="carousel" class="photo-carousel" role="region">
+    <section class="lab-life container" aria-labelledby="life-title"><div class="life-copy"><p class="eyebrow">ABOUT US</p><h2 id="life-title">Hello, we’re MAGIC Lab at NUS.</h2><p>We study robot learning, embodied AI, and general-purpose manipulation at the National University of Singapore. Our goal is to build machines that perceive, reason, and act in the physical world.</p><p>Led by <a href="https://jiafei1224.github.io/">Jiafei Duan</a>, we’re a growing team of researchers who share a curiosity about intelligent robots.</p><a class="plain-link" href="#join">Come build with us <span aria-hidden="true">→</span></a></div><div class="life-photos"><h3 class="sr-only" id="group-photo-heading">Life at MAGIC Lab</h3><div aria-labelledby="group-photo-heading" aria-roledescription="carousel" class="photo-carousel" role="region">
 <div aria-label="Group photos. Swipe or use the arrow keys to browse." class="photo-track" id="group-photo-track" tabindex="0">
 <div aria-label="1 of 2: Latest group photo" aria-roledescription="slide" class="photo-slide" role="group">
 <img alt="MAGIC Lab members gathered around a table for a group dinner" height="3024" loading="lazy" src="group-photo-2026-11.jpg" width="4032"/>
@@ -543,8 +565,8 @@
 </div>
 </div></div></section>
 
-    <section class="join-section" id="join" aria-labelledby="join-title"><div class="container join-grid"><div><p class="eyebrow">05 / JOIN MAGIC LAB</p><h2 id="join-title">Help shape what<br> robots do next.</h2><p>We’re looking for people who are excited about bringing AI into the physical world. Bring your curiosity. Build something that matters.</p><a class="plain-link" href="mailto:duanj1@nus.edu.sg">Get in touch <span aria-hidden="true">↗</span></a></div><div class="openings"><article><span class="position-type">FULL-TIME · PAID</span><h3>Research Engineers & Assistants</h3><p>Work on frontier robotics research. Prior robotics experience is welcome, but not required.</p><a class="button button-primary" href="https://forms.gle/2XWxqKgmFtHRFzrQ8">Apply to the lab <span aria-hidden="true">↗</span></a><small>After applying, reach out by email.</small></article><article><span class="position-type">GRADUATE RESEARCH</span><h3>PhD students</h3><p>Two openings for the upcoming admissions cycle at NUS School of Computing.</p><a class="plain-link" href="https://www.comp.nus.edu.sg/programmes/pg/phdcs/application/">Explore PhD admissions <span aria-hidden="true">↗</span></a></article></div></div><div class="container singapore-note" id="why-singapore"><span>WHY SINGAPORE?</span><p>A global meeting point for robotics research, ambitious startups, and industry. Build your research career in a connected international community.</p></div></section>
+    <section class="join-section" id="join" aria-labelledby="join-title"><div class="container join-grid"><div><p class="eyebrow">JOIN MAGIC LAB</p><h2 id="join-title">Let’s build what comes next.</h2><p>We’re looking for people who are excited about bringing AI into the physical world. Bring your curiosity. Build something that matters.</p><a class="plain-link" href="mailto:duanj1@nus.edu.sg">Get in touch <span aria-hidden="true">↗</span></a></div><div class="openings"><article><span class="position-type">FULL-TIME · PAID</span><h3>Research Engineers & Assistants</h3><p>Work on frontier robotics research. Prior robotics experience is welcome, but not required.</p><a class="button button-primary" href="https://forms.gle/2XWxqKgmFtHRFzrQ8">Apply to the lab <span aria-hidden="true">↗</span></a><small>After applying, reach out by email.</small></article><article><span class="position-type">GRADUATE RESEARCH</span><h3>PhD students</h3><p>Two openings for the upcoming admissions cycle at NUS School of Computing.</p><a class="plain-link" href="https://www.comp.nus.edu.sg/programmes/pg/phdcs/application/">Explore PhD admissions <span aria-hidden="true">↗</span></a></article></div></div><div class="container singapore-note" id="why-singapore"><span>WHY SINGAPORE?</span><p>A global meeting point for robotics research, ambitious startups, and industry. Build your research career in a connected international community.</p></div></section>
   </main>
-  <footer class="site-footer" id="contact"><div class="container footer-main"><div><a class="footer-brand" href="#top">MAGIC<span>LAB</span></a><p>Manipulation and General Intelligence Control</p><p>National University of Singapore<br> School of Computing</p></div><div class="footer-contact"><p class="eyebrow">LET’S CONNECT</p><a href="mailto:duanj1@nus.edu.sg">duanj1@nus.edu.sg <span aria-hidden="true">↗</span></a><div class="footer-social"><a href="https://github.com/MAGICLAB-NUS">GitHub ↗</a><a href="https://scholar.google.com/citations?user=d1WCSJIAAAAJ">Google Scholar ↗</a></div></div></div><details class="visitor-details container"><summary>Global visitors</summary><img src="https://github-visitor-counter-tau.vercel.app/api?repo=MAGIC-AILab/magic-ailab.github.io&amp;theme=github&amp;columns=4&amp;maxflags=12&amp;label=Visitors&amp;showcount=true" alt="Visitor counter showing countries of visitors to the MAGIC Lab website" loading="lazy" /></details><div class="container footer-bottom"><span>© <span id="current-year">2026</span> MAGIC Lab · Singapore</span><a href="#top">Back to top ↑</a></div></footer>
+  <footer class="site-footer" id="contact"><div class="container footer-main"><div><a class="footer-brand" href="#top">MAGIC<span>LAB</span></a><p>Manipulation and General Intelligence Control</p><p>National University of Singapore<br> School of Computing</p></div><div class="footer-links"><h3>Explore</h3><a href="#research">Research</a><a href="#publications">Publications</a><a href="#team">People</a><a href="#robots">Lab robots</a></div><div class="footer-contact"><p class="eyebrow">LET’S CONNECT</p><a href="mailto:duanj1@nus.edu.sg">duanj1@nus.edu.sg <span aria-hidden="true">↗</span></a><div class="footer-social"><a href="https://github.com/MAGICLAB-NUS">GitHub ↗</a><a href="https://scholar.google.com/citations?user=d1WCSJIAAAAJ">Google Scholar ↗</a></div></div></div><details class="visitor-details container"><summary>Global visitors</summary><img src="https://github-visitor-counter-tau.vercel.app/api?repo=MAGIC-AILab/magic-ailab.github.io&amp;theme=github&amp;columns=4&amp;maxflags=12&amp;label=Visitors&amp;showcount=true" alt="Visitor counter showing countries of visitors to the MAGIC Lab website" loading="lazy" /></details><div class="container footer-bottom"><span>© <span id="current-year">2026</span> MAGIC Lab · Singapore</span><a href="#top">Back to top ↑</a></div></footer>
 </body>
 </html>
