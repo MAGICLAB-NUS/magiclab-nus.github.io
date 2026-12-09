@@ -179,6 +179,22 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
   justify-content:space-between;
   gap:32px
 }
+.header-brands {
+  display:flex;
+  align-items:center;
+  gap:24px;
+  flex-shrink:0
+}
+.university-brand {
+  display:flex;
+  align-items:center;
+  padding:10px 0 10px 24px;
+  border-left:1px solid var(--line)
+}
+.university-brand img {
+  width:168px;
+  height:auto
+}
 .brand {
   display:flex;
   flex-direction:column;
@@ -1151,6 +1167,22 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
   }
 }
 @media(max-width:1100px) {
+  .header-inner {
+    gap:20px
+  }
+  .header-brands {
+    gap:16px
+  }
+  .brand img {
+    width:150px;
+    height:37px
+  }
+  .university-brand {
+    padding-left:16px
+  }
+  .university-brand img {
+    width:144px
+  }
   .container {
     width:calc(100% - 64px)
   }
@@ -1487,6 +1519,37 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
   }
 }
 @media(max-width:520px) {
+  .header-inner {
+    width:calc(100% - 32px);
+    gap:10px
+  }
+  .header-brands {
+    gap:12px
+  }
+  .brand img {
+    width:clamp(96px,26vw,132px);
+    height:auto
+  }
+  .brand>span {
+    font-size:5px;
+    letter-spacing:.1em
+  }
+  .university-brand {
+    padding-left:12px
+  }
+  .university-brand img {
+    width:clamp(100px,28vw,140px)
+  }
+  .menu-toggle {
+    flex-shrink:0;
+    width:38px;
+    min-height:38px;
+    justify-content:center;
+    padding:8px
+  }
+  .menu-toggle>span:first-child {
+    display:none
+  }
   .container {
     width:calc(100% - 36px)
   }
