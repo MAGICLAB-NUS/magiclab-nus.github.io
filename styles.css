@@ -194,8 +194,9 @@ input::placeholder {color:var(--muted)}
 .people-group li>a {font-weight:600}
 .member-degree:not(:empty) {display:block;font-size:12px;color:var(--muted);margin-top:3px}
 .alumni {margin-top:45px;border-top:1px solid var(--line);padding-top:25px}
-.alumni>summary {display:flex;justify-content:space-between;cursor:pointer;font-size:26px;font-weight:500;letter-spacing:-.035em}
-.alumni>summary>span {font-size:12px;font-weight:400;letter-spacing:0;color:var(--muted);display:flex;align-items:center;gap:20px}
+.alumni-heading {display:flex;align-items:center;justify-content:space-between;gap:20px}
+.alumni-heading h3 {font-size:26px;font-weight:500;letter-spacing:-.035em;margin:0}
+.alumni-heading p {font-size:12px;color:var(--muted);margin:0}
 .alumni-list {display:grid;grid-template-columns:1fr 1fr;gap:15px 30px;font-size:13px;color:var(--muted);padding:20px 0 0;list-style:none}
 .alumni-list a {color:var(--ink)}
 .robot-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
@@ -407,8 +408,7 @@ input::placeholder {color:var(--muted)}
   .people-group h3 {font-size:21px}
   .people-group li {font-size:13px;overflow-wrap:anywhere}
   .member-degree:not(:empty) {font-size:11px}
-  .alumni>summary>span {font-size:0;gap:0}
-  .alumni>summary>span>span {font-size:20px}
+  .alumni-heading {align-items:flex-start;flex-direction:column;gap:8px}
   .alumni-list {grid-template-columns:1fr;font-size:12px}
   .robot-grid {gap:18px}
   .robot-card {padding:8px 8px 17px}
