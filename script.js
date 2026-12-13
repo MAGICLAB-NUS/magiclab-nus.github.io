@@ -7,7 +7,7 @@ function updateThemeControl() {
   const dark = document.documentElement.dataset.theme === "dark";
   themeToggle.setAttribute("aria-pressed", String(dark));
   themeToggle.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
-  document.querySelector('meta[name="theme-color"]').content = dark ? "#11151c" : "#ffffff";
+  document.querySelector('meta[name="theme-color"]').content = dark ? "#0a2629" : "#faf2e9";
 }
 themeToggle.addEventListener("click", () => {
   const theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
