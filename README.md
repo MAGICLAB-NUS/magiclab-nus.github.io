@@ -34,7 +34,7 @@ The December 9, 2026 refresh uses the publication metadata at https://jiafei1224
 
 Featured publication previews in `assets/publications/` are stills from the research videos on Jiafei Duan's website. `assets/media/force2act-demo.mp4` is a short, silent excerpt of the Force2Act demo from that site. It loads when visible, pauses offscreen, and does not automatically play when reduced motion or data saving is requested. The original robot images and lab photos are retained.
 
-The visual direction takes inspiration from https://allenai.org/: warm cream and deep teal, pink pill buttons, a floating navigation bar, an atmospheric hero, and overlapping research features. The centered MAGIC Lab logo and NUS header logo are preserved. All content and research imagery remain MAGIC Lab’s. The NUS Computing logos come from the official School of Computing website (https://www.comp.nus.edu.sg/). Typography uses Manrope through Google Fonts, with local system fallbacks. The hero atmosphere is rendered in CSS, with no external artwork or animation dependency.
+The visual direction takes inspiration from https://allenai.org/: warm cream and deep teal, blue buttons and accents, a floating navigation bar, an atmospheric hero, and overlapping research features. The centered MAGIC Lab logo and NUS header logo are preserved. All content and research imagery remain MAGIC Lab’s. The NUS Computing logos come from the official School of Computing website (https://www.comp.nus.edu.sg/). Typography uses Manrope through Google Fonts, with local system fallbacks. The hero atmosphere is rendered in CSS, with no external artwork or animation dependency.
 
 ## Before publishing
 
